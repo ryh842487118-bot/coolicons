@@ -1,7 +1,7 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND.
 // Source: icons/manifest.json and icons/svg/
 // Upstream: https://github.com/krystonschwarze/coolicons
-// Upstream manifest version: 1; source commit: ce57bcda; manifest hash: c48b0923a42e
+// Upstream manifest version: 1; source commit: a57077049; manifest hash: 82ff57886b82
 // Regenerate with: node scripts/build-flutter.mjs
 
 import '../cool_icon_data.dart';
@@ -10,6 +10,14 @@ import 'icons/accessibility.dart' as icon_accessibility;
 import 'icons/accessibility_alt.dart' as icon_accessibility_alt;
 import 'icons/activity.dart' as icon_activity;
 import 'icons/agent.dart' as icon_agent;
+import 'icons/agent_check_corner.dart' as icon_agent_check_corner;
+import 'icons/agent_clock_corner.dart' as icon_agent_clock_corner;
+import 'icons/agent_close_corner.dart' as icon_agent_close_corner;
+import 'icons/agent_pause_corner.dart' as icon_agent_pause_corner;
+import 'icons/agent_plus_corner.dart' as icon_agent_plus_corner;
+import 'icons/agent_sync_corner.dart' as icon_agent_sync_corner;
+import 'icons/agent_warning_corner.dart' as icon_agent_warning_corner;
+import 'icons/agents.dart' as icon_agents;
 import 'icons/air_conditioner.dart' as icon_air_conditioner;
 import 'icons/air_conditioner_off.dart' as icon_air_conditioner_off;
 import 'icons/air_conditioner_off_centered.dart'
@@ -42,6 +50,8 @@ import 'icons/arrow_badge_up.dart' as icon_arrow_badge_up;
 import 'icons/arrow_big_down.dart' as icon_arrow_big_down;
 import 'icons/arrow_big_left.dart' as icon_arrow_big_left;
 import 'icons/arrow_big_right.dart' as icon_arrow_big_right;
+import 'icons/arrow_big_turn_up_left.dart' as icon_arrow_big_turn_up_left;
+import 'icons/arrow_big_turn_up_right.dart' as icon_arrow_big_turn_up_right;
 import 'icons/arrow_big_up.dart' as icon_arrow_big_up;
 import 'icons/arrow_down.dart' as icon_arrow_down;
 import 'icons/arrow_down_from_line.dart' as icon_arrow_down_from_line;
@@ -68,6 +78,7 @@ import 'icons/arrow_right_from_line.dart' as icon_arrow_right_from_line;
 import 'icons/arrow_right_large.dart' as icon_arrow_right_large;
 import 'icons/arrow_right_small.dart' as icon_arrow_right_small;
 import 'icons/arrow_right_to_line.dart' as icon_arrow_right_to_line;
+import 'icons/arrow_scatter.dart' as icon_arrow_scatter;
 import 'icons/arrow_turn_down_left.dart' as icon_arrow_turn_down_left;
 import 'icons/arrow_turn_down_right.dart' as icon_arrow_turn_down_right;
 import 'icons/arrow_turn_left_down.dart' as icon_arrow_turn_left_down;
@@ -132,6 +143,8 @@ import 'icons/bell_dot.dart' as icon_bell_dot;
 import 'icons/bell_off.dart' as icon_bell_off;
 import 'icons/bell_ring.dart' as icon_bell_ring;
 import 'icons/bike.dart' as icon_bike;
+import 'icons/bike_mountain.dart' as icon_bike_mountain;
+import 'icons/bike_rider.dart' as icon_bike_rider;
 import 'icons/billboard.dart' as icon_billboard;
 import 'icons/binoculars.dart' as icon_binoculars;
 import 'icons/biogas_plant.dart' as icon_biogas_plant;
@@ -139,6 +152,7 @@ import 'icons/biohazard.dart' as icon_biohazard;
 import 'icons/bird.dart' as icon_bird;
 import 'icons/blinds.dart' as icon_blinds;
 import 'icons/blockquote.dart' as icon_blockquote;
+import 'icons/blockquote_alt.dart' as icon_blockquote_alt;
 import 'icons/blocks.dart' as icon_blocks;
 import 'icons/bluesky.dart' as icon_bluesky;
 import 'icons/bluetooth.dart' as icon_bluetooth;
@@ -180,9 +194,12 @@ import 'icons/building_1.dart' as icon_building_1;
 import 'icons/building_2.dart' as icon_building_2;
 import 'icons/building_3.dart' as icon_building_3;
 import 'icons/building_4.dart' as icon_building_4;
+import 'icons/building_5.dart' as icon_building_5;
 import 'icons/building_apartment.dart' as icon_building_apartment;
+import 'icons/building_arch.dart' as icon_building_arch;
 import 'icons/building_dome.dart' as icon_building_dome;
 import 'icons/building_office.dart' as icon_building_office;
+import 'icons/building_tree.dart' as icon_building_tree;
 import 'icons/bulb.dart' as icon_bulb;
 import 'icons/bulb_sparkle.dart' as icon_bulb_sparkle;
 import 'icons/bulb_wifi.dart' as icon_bulb_wifi;
@@ -190,6 +207,8 @@ import 'icons/burger.dart' as icon_burger;
 import 'icons/bus.dart' as icon_bus;
 import 'icons/bus_side.dart' as icon_bus_side;
 import 'icons/butterfly.dart' as icon_butterfly;
+import 'icons/cabin.dart' as icon_cabin;
+import 'icons/cabin_alt.dart' as icon_cabin_alt;
 import 'icons/cable.dart' as icon_cable;
 import 'icons/cable_car.dart' as icon_cable_car;
 import 'icons/cable_car_alt.dart' as icon_cable_car_alt;
@@ -204,6 +223,7 @@ import 'icons/calendar_close.dart' as icon_calendar_close;
 import 'icons/calendar_close_corner.dart' as icon_calendar_close_corner;
 import 'icons/calendar_days.dart' as icon_calendar_days;
 import 'icons/calendar_dot.dart' as icon_calendar_dot;
+import 'icons/calendar_dot_corner.dart' as icon_calendar_dot_corner;
 import 'icons/calendar_edit.dart' as icon_calendar_edit;
 import 'icons/calendar_edit_corner.dart' as icon_calendar_edit_corner;
 import 'icons/calendar_event.dart' as icon_calendar_event;
@@ -233,8 +253,10 @@ import 'icons/captions.dart' as icon_captions;
 import 'icons/car.dart' as icon_car;
 import 'icons/car_electric.dart' as icon_car_electric;
 import 'icons/car_electric_side.dart' as icon_car_electric_side;
+import 'icons/car_roof_tent.dart' as icon_car_roof_tent;
 import 'icons/car_side.dart' as icon_car_side;
 import 'icons/caravan.dart' as icon_caravan;
+import 'icons/cards.dart' as icon_cards;
 import 'icons/caret_down.dart' as icon_caret_down;
 import 'icons/caret_left.dart' as icon_caret_left;
 import 'icons/caret_right.dart' as icon_caret_right;
@@ -338,9 +360,12 @@ import 'icons/chat_sparkle_corner.dart' as icon_chat_sparkle_corner;
 import 'icons/chat_text.dart' as icon_chat_text;
 import 'icons/chat_warning.dart' as icon_chat_warning;
 import 'icons/chat_warning_corner.dart' as icon_chat_warning_corner;
+import 'icons/chat_zap.dart' as icon_chat_zap;
+import 'icons/chat_zap_corner.dart' as icon_chat_zap_corner;
 import 'icons/check.dart' as icon_check;
 import 'icons/check_all.dart' as icon_check_all;
 import 'icons/check_large.dart' as icon_check_large;
+import 'icons/check_small.dart' as icon_check_small;
 import 'icons/checkbox.dart' as icon_checkbox;
 import 'icons/checkbox_checked.dart' as icon_checkbox_checked;
 import 'icons/checkbox_partial.dart' as icon_checkbox_partial;
@@ -416,6 +441,7 @@ import 'icons/circle_dashed_play_three_quarter.dart'
     as icon_circle_dashed_play_three_quarter;
 import 'icons/circle_dashed_plus.dart' as icon_circle_dashed_plus;
 import 'icons/circle_dot.dart' as icon_circle_dot;
+import 'icons/circle_dotted.dart' as icon_circle_dotted;
 import 'icons/circle_droplet.dart' as icon_circle_droplet;
 import 'icons/circle_help.dart' as icon_circle_help;
 import 'icons/circle_info.dart' as icon_circle_info;
@@ -423,6 +449,7 @@ import 'icons/circle_medium.dart' as icon_circle_medium;
 import 'icons/circle_minus.dart' as icon_circle_minus;
 import 'icons/circle_more_horizontal.dart' as icon_circle_more_horizontal;
 import 'icons/circle_more_vertical.dart' as icon_circle_more_vertical;
+import 'icons/circle_parking.dart' as icon_circle_parking;
 import 'icons/circle_pause.dart' as icon_circle_pause;
 import 'icons/circle_play.dart' as icon_circle_play;
 import 'icons/circle_plus.dart' as icon_circle_plus;
@@ -430,6 +457,9 @@ import 'icons/circle_progress_half.dart' as icon_circle_progress_half;
 import 'icons/circle_progress_quarter.dart' as icon_circle_progress_quarter;
 import 'icons/circle_progress_three_quarter.dart'
     as icon_circle_progress_three_quarter;
+import 'icons/circle_reload.dart' as icon_circle_reload;
+import 'icons/circle_skip_back.dart' as icon_circle_skip_back;
+import 'icons/circle_skip_forward.dart' as icon_circle_skip_forward;
 import 'icons/circle_slash.dart' as icon_circle_slash;
 import 'icons/circle_small.dart' as icon_circle_small;
 import 'icons/circle_sparkle.dart' as icon_circle_sparkle;
@@ -440,6 +470,7 @@ import 'icons/circuit_board.dart' as icon_circuit_board;
 import 'icons/circus_tent.dart' as icon_circus_tent;
 import 'icons/city.dart' as icon_city;
 import 'icons/clapperboard.dart' as icon_clapperboard;
+import 'icons/climbing.dart' as icon_climbing;
 import 'icons/clipboard.dart' as icon_clipboard;
 import 'icons/clipboard_check.dart' as icon_clipboard_check;
 import 'icons/clipboard_check_corner.dart' as icon_clipboard_check_corner;
@@ -511,6 +542,7 @@ import 'icons/co2.dart' as icon_co2;
 import 'icons/coach.dart' as icon_coach;
 import 'icons/coach_front.dart' as icon_coach_front;
 import 'icons/code.dart' as icon_code;
+import 'icons/code_alt.dart' as icon_code_alt;
 import 'icons/code_block.dart' as icon_code_block;
 import 'icons/code_sparkle.dart' as icon_code_sparkle;
 import 'icons/coffee.dart' as icon_coffee;
@@ -518,14 +550,24 @@ import 'icons/coffee_to_go.dart' as icon_coffee_to_go;
 import 'icons/cog_railway.dart' as icon_cog_railway;
 import 'icons/coin_jar.dart' as icon_coin_jar;
 import 'icons/coins.dart' as icon_coins;
+import 'icons/coins_stack.dart' as icon_coins_stack;
 import 'icons/column_minus.dart' as icon_column_minus;
 import 'icons/column_plus.dart' as icon_column_plus;
 import 'icons/columns.dart' as icon_columns;
 import 'icons/combobox.dart' as icon_combobox;
 import 'icons/command.dart' as icon_command;
 import 'icons/compass.dart' as icon_compass;
+import 'icons/compass_down.dart' as icon_compass_down;
+import 'icons/compass_down_left.dart' as icon_compass_down_left;
+import 'icons/compass_down_right.dart' as icon_compass_down_right;
+import 'icons/compass_left.dart' as icon_compass_left;
+import 'icons/compass_right.dart' as icon_compass_right;
+import 'icons/compass_up.dart' as icon_compass_up;
+import 'icons/compass_up_left.dart' as icon_compass_up_left;
+import 'icons/compass_up_right.dart' as icon_compass_up_right;
 import 'icons/component.dart' as icon_component;
 import 'icons/component_instance.dart' as icon_component_instance;
+import 'icons/concierge_bell.dart' as icon_concierge_bell;
 import 'icons/contacts.dart' as icon_contacts;
 import 'icons/container.dart' as icon_container;
 import 'icons/control_tower.dart' as icon_control_tower;
@@ -580,6 +622,7 @@ import 'icons/currency_solana.dart' as icon_currency_solana;
 import 'icons/currency_yen.dart' as icon_currency_yen;
 import 'icons/cursor.dart' as icon_cursor;
 import 'icons/cursor_click.dart' as icon_cursor_click;
+import 'icons/cursor_click_alt.dart' as icon_cursor_click_alt;
 import 'icons/cursor_not_allowed.dart' as icon_cursor_not_allowed;
 import 'icons/cursor_sparkle.dart' as icon_cursor_sparkle;
 import 'icons/cursor_square.dart' as icon_cursor_square;
@@ -631,6 +674,7 @@ import 'icons/dna.dart' as icon_dna;
 import 'icons/dog.dart' as icon_dog;
 import 'icons/door.dart' as icon_door;
 import 'icons/doorbell.dart' as icon_doorbell;
+import 'icons/dot.dart' as icon_dot;
 import 'icons/download.dart' as icon_download;
 import 'icons/drag_horizontal.dart' as icon_drag_horizontal;
 import 'icons/drag_vertical.dart' as icon_drag_vertical;
@@ -665,10 +709,12 @@ import 'icons/ev_plug.dart' as icon_ev_plug;
 import 'icons/excavator.dart' as icon_excavator;
 import 'icons/exit.dart' as icon_exit;
 import 'icons/expand.dart' as icon_expand;
+import 'icons/expand_alt.dart' as icon_expand_alt;
 import 'icons/export.dart' as icon_export;
 import 'icons/external_link.dart' as icon_external_link;
 import 'icons/external_link_alt.dart' as icon_external_link_alt;
 import 'icons/eye.dart' as icon_eye;
+import 'icons/eye_closed.dart' as icon_eye_closed;
 import 'icons/eye_off.dart' as icon_eye_off;
 import 'icons/eyedropper.dart' as icon_eyedropper;
 import 'icons/face_angry.dart' as icon_face_angry;
@@ -677,6 +723,7 @@ import 'icons/face_laugh.dart' as icon_face_laugh;
 import 'icons/face_neutral.dart' as icon_face_neutral;
 import 'icons/face_sad.dart' as icon_face_sad;
 import 'icons/face_smile.dart' as icon_face_smile;
+import 'icons/face_smile_beam.dart' as icon_face_smile_beam;
 import 'icons/face_smile_minus_corner.dart' as icon_face_smile_minus_corner;
 import 'icons/face_smile_plus_corner.dart' as icon_face_smile_plus_corner;
 import 'icons/face_surprised.dart' as icon_face_surprised;
@@ -693,47 +740,93 @@ import 'icons/ferry.dart' as icon_ferry;
 import 'icons/figma.dart' as icon_figma;
 import 'icons/file.dart' as icon_file;
 import 'icons/file_archive.dart' as icon_file_archive;
+import 'icons/file_braces.dart' as icon_file_braces;
+import 'icons/file_c.dart' as icon_file_c;
+import 'icons/file_chart.dart' as icon_file_chart;
 import 'icons/file_check.dart' as icon_file_check;
 import 'icons/file_check_corner.dart' as icon_file_check_corner;
 import 'icons/file_clock_corner.dart' as icon_file_clock_corner;
 import 'icons/file_close.dart' as icon_file_close;
 import 'icons/file_close_corner.dart' as icon_file_close_corner;
 import 'icons/file_code.dart' as icon_file_code;
+import 'icons/file_cpp.dart' as icon_file_cpp;
+import 'icons/file_cs.dart' as icon_file_cs;
+import 'icons/file_css.dart' as icon_file_css;
+import 'icons/file_csv.dart' as icon_file_csv;
+import 'icons/file_currency_euro.dart' as icon_file_currency_euro;
+import 'icons/file_doc.dart' as icon_file_doc;
 import 'icons/file_download.dart' as icon_file_download;
 import 'icons/file_download_corner.dart' as icon_file_download_corner;
 import 'icons/file_edit.dart' as icon_file_edit;
 import 'icons/file_edit_corner.dart' as icon_file_edit_corner;
+import 'icons/file_env.dart' as icon_file_env;
+import 'icons/file_gif.dart' as icon_file_gif;
+import 'icons/file_go.dart' as icon_file_go;
 import 'icons/file_help.dart' as icon_file_help;
 import 'icons/file_help_corner.dart' as icon_file_help_corner;
+import 'icons/file_html.dart' as icon_file_html;
+import 'icons/file_image.dart' as icon_file_image;
+import 'icons/file_jpg.dart' as icon_file_jpg;
+import 'icons/file_js.dart' as icon_file_js;
+import 'icons/file_jsx.dart' as icon_file_jsx;
 import 'icons/file_lock_corner.dart' as icon_file_lock_corner;
+import 'icons/file_md.dart' as icon_file_md;
+import 'icons/file_mdx.dart' as icon_file_mdx;
 import 'icons/file_minus.dart' as icon_file_minus;
 import 'icons/file_minus_corner.dart' as icon_file_minus_corner;
+import 'icons/file_mov.dart' as icon_file_mov;
+import 'icons/file_mp3.dart' as icon_file_mp3;
+import 'icons/file_mp4.dart' as icon_file_mp4;
+import 'icons/file_music_note.dart' as icon_file_music_note;
 import 'icons/file_off.dart' as icon_file_off;
 import 'icons/file_pause_corner.dart' as icon_file_pause_corner;
+import 'icons/file_pdf.dart' as icon_file_pdf;
 import 'icons/file_percent.dart' as icon_file_percent;
 import 'icons/file_percent_corner.dart' as icon_file_percent_corner;
 import 'icons/file_phone_corner.dart' as icon_file_phone_corner;
+import 'icons/file_php.dart' as icon_file_php;
 import 'icons/file_pin_corner.dart' as icon_file_pin_corner;
+import 'icons/file_play.dart' as icon_file_play;
 import 'icons/file_plus.dart' as icon_file_plus;
 import 'icons/file_plus_corner.dart' as icon_file_plus_corner;
+import 'icons/file_png.dart' as icon_file_png;
+import 'icons/file_ppt.dart' as icon_file_ppt;
+import 'icons/file_presentation.dart' as icon_file_presentation;
+import 'icons/file_py.dart' as icon_file_py;
+import 'icons/file_rb.dart' as icon_file_rb;
+import 'icons/file_rs.dart' as icon_file_rs;
 import 'icons/file_search.dart' as icon_file_search;
 import 'icons/file_search_corner.dart' as icon_file_search_corner;
 import 'icons/file_settings_corner.dart' as icon_file_settings_corner;
+import 'icons/file_sh.dart' as icon_file_sh;
 import 'icons/file_share_corner.dart' as icon_file_share_corner;
 import 'icons/file_shield.dart' as icon_file_shield;
 import 'icons/file_shield_corner.dart' as icon_file_shield_corner;
 import 'icons/file_signature.dart' as icon_file_signature;
 import 'icons/file_sparkle_corner.dart' as icon_file_sparkle_corner;
 import 'icons/file_spreadsheet.dart' as icon_file_spreadsheet;
+import 'icons/file_sql.dart' as icon_file_sql;
 import 'icons/file_star_corner.dart' as icon_file_star_corner;
+import 'icons/file_svg.dart' as icon_file_svg;
 import 'icons/file_sync_corner.dart' as icon_file_sync_corner;
 import 'icons/file_text.dart' as icon_file_text;
+import 'icons/file_ts.dart' as icon_file_ts;
+import 'icons/file_tsx.dart' as icon_file_tsx;
+import 'icons/file_txt.dart' as icon_file_txt;
 import 'icons/file_type.dart' as icon_file_type;
 import 'icons/file_upload.dart' as icon_file_upload;
 import 'icons/file_upload_corner.dart' as icon_file_upload_corner;
+import 'icons/file_vector.dart' as icon_file_vector;
+import 'icons/file_vue.dart' as icon_file_vue;
 import 'icons/file_warning.dart' as icon_file_warning;
 import 'icons/file_warning_corner.dart' as icon_file_warning_corner;
+import 'icons/file_wav.dart' as icon_file_wav;
+import 'icons/file_waveform.dart' as icon_file_waveform;
+import 'icons/file_xls.dart' as icon_file_xls;
+import 'icons/file_xml.dart' as icon_file_xml;
+import 'icons/file_yml.dart' as icon_file_yml;
 import 'icons/file_zap_corner.dart' as icon_file_zap_corner;
+import 'icons/file_zip.dart' as icon_file_zip;
 import 'icons/files.dart' as icon_files;
 import 'icons/film.dart' as icon_film;
 import 'icons/filter.dart' as icon_filter;
@@ -747,6 +840,7 @@ import 'icons/firewood.dart' as icon_firewood;
 import 'icons/first_aid.dart' as icon_first_aid;
 import 'icons/fish.dart' as icon_fish;
 import 'icons/flag.dart' as icon_flag;
+import 'icons/flag_check.dart' as icon_flag_check;
 import 'icons/flag_checkered.dart' as icon_flag_checkered;
 import 'icons/flag_triangle.dart' as icon_flag_triangle;
 import 'icons/flame.dart' as icon_flame;
@@ -775,12 +869,15 @@ import 'icons/folder_edit.dart' as icon_folder_edit;
 import 'icons/folder_edit_corner.dart' as icon_folder_edit_corner;
 import 'icons/folder_help.dart' as icon_folder_help;
 import 'icons/folder_help_corner.dart' as icon_folder_help_corner;
+import 'icons/folder_image.dart' as icon_folder_image;
 import 'icons/folder_lock_corner.dart' as icon_folder_lock_corner;
 import 'icons/folder_minus.dart' as icon_folder_minus;
 import 'icons/folder_minus_corner.dart' as icon_folder_minus_corner;
+import 'icons/folder_music_note.dart' as icon_folder_music_note;
 import 'icons/folder_open.dart' as icon_folder_open;
 import 'icons/folder_pause_corner.dart' as icon_folder_pause_corner;
 import 'icons/folder_pin_corner.dart' as icon_folder_pin_corner;
+import 'icons/folder_play.dart' as icon_folder_play;
 import 'icons/folder_plus.dart' as icon_folder_plus;
 import 'icons/folder_plus_corner.dart' as icon_folder_plus_corner;
 import 'icons/folder_search.dart' as icon_folder_search;
@@ -813,12 +910,16 @@ import 'icons/gallery.dart' as icon_gallery;
 import 'icons/gamepad.dart' as icon_gamepad;
 import 'icons/gas_cylinder.dart' as icon_gas_cylinder;
 import 'icons/gauge.dart' as icon_gauge;
+import 'icons/gauge_high.dart' as icon_gauge_high;
+import 'icons/gauge_low.dart' as icon_gauge_low;
+import 'icons/gauge_medium.dart' as icon_gauge_medium;
 import 'icons/gavel.dart' as icon_gavel;
 import 'icons/gem.dart' as icon_gem;
 import 'icons/generator.dart' as icon_generator;
 import 'icons/ghost.dart' as icon_ghost;
 import 'icons/gif.dart' as icon_gif;
 import 'icons/gift.dart' as icon_gift;
+import 'icons/gift_card.dart' as icon_gift_card;
 import 'icons/git_branch.dart' as icon_git_branch;
 import 'icons/git_cherry_pick.dart' as icon_git_cherry_pick;
 import 'icons/git_commit.dart' as icon_git_commit;
@@ -836,16 +937,21 @@ import 'icons/github.dart' as icon_github;
 import 'icons/gitlab.dart' as icon_gitlab;
 import 'icons/glass_water.dart' as icon_glass_water;
 import 'icons/globe.dart' as icon_globe;
+import 'icons/globe_check_corner.dart' as icon_globe_check_corner;
+import 'icons/globe_close_corner.dart' as icon_globe_close_corner;
 import 'icons/globe_dots.dart' as icon_globe_dots;
 import 'icons/globe_lock_corner.dart' as icon_globe_lock_corner;
 import 'icons/globe_off.dart' as icon_globe_off;
 import 'icons/globe_search_corner.dart' as icon_globe_search_corner;
+import 'icons/globe_stand.dart' as icon_globe_stand;
 import 'icons/golf.dart' as icon_golf;
 import 'icons/google.dart' as icon_google;
 import 'icons/graduation_cap.dart' as icon_graduation_cap;
 import 'icons/graphics_card.dart' as icon_graphics_card;
+import 'icons/grass.dart' as icon_grass;
 import 'icons/grid.dart' as icon_grid;
 import 'icons/grid_alt.dart' as icon_grid_alt;
+import 'icons/grill.dart' as icon_grill;
 import 'icons/group.dart' as icon_group;
 import 'icons/hammer.dart' as icon_hammer;
 import 'icons/hand.dart' as icon_hand;
@@ -855,6 +961,7 @@ import 'icons/hand_heart.dart' as icon_hand_heart;
 import 'icons/hand_helping.dart' as icon_hand_helping;
 import 'icons/hand_key.dart' as icon_hand_key;
 import 'icons/hand_pointer.dart' as icon_hand_pointer;
+import 'icons/hand_pointer_click.dart' as icon_hand_pointer_click;
 import 'icons/hand_wave.dart' as icon_hand_wave;
 import 'icons/handbag.dart' as icon_handbag;
 import 'icons/handshake.dart' as icon_handshake;
@@ -896,9 +1003,11 @@ import 'icons/hexagon_minus.dart' as icon_hexagon_minus;
 import 'icons/hexagon_plus.dart' as icon_hexagon_plus;
 import 'icons/hexagon_warning.dart' as icon_hexagon_warning;
 import 'icons/highlighter.dart' as icon_highlighter;
+import 'icons/hiking.dart' as icon_hiking;
 import 'icons/history.dart' as icon_history;
 import 'icons/horse.dart' as icon_horse;
 import 'icons/hospital.dart' as icon_hospital;
+import 'icons/hot_tub.dart' as icon_hot_tub;
 import 'icons/hotel.dart' as icon_hotel;
 import 'icons/hourglass.dart' as icon_hourglass;
 import 'icons/house.dart' as icon_house;
@@ -912,6 +1021,7 @@ import 'icons/house_arrow_right.dart' as icon_house_arrow_right;
 import 'icons/house_arrow_up_right.dart' as icon_house_arrow_up_right;
 import 'icons/house_check.dart' as icon_house_check;
 import 'icons/house_check_corner.dart' as icon_house_check_corner;
+import 'icons/house_circle.dart' as icon_house_circle;
 import 'icons/house_close.dart' as icon_house_close;
 import 'icons/house_close_corner.dart' as icon_house_close_corner;
 import 'icons/house_connection.dart' as icon_house_connection;
@@ -930,7 +1040,6 @@ import 'icons/house_minus.dart' as icon_house_minus;
 import 'icons/house_minus_corner.dart' as icon_house_minus_corner;
 import 'icons/house_percent.dart' as icon_house_percent;
 import 'icons/house_percent_corner.dart' as icon_house_percent_corner;
-import 'icons/house_pin_corner.dart' as icon_house_pin_corner;
 import 'icons/house_plus.dart' as icon_house_plus;
 import 'icons/house_plus_corner.dart' as icon_house_plus_corner;
 import 'icons/house_search.dart' as icon_house_search;
@@ -940,6 +1049,7 @@ import 'icons/house_shield.dart' as icon_house_shield;
 import 'icons/house_shield_corner.dart' as icon_house_shield_corner;
 import 'icons/house_solar_panel.dart' as icon_house_solar_panel;
 import 'icons/house_solar_panel_corner.dart' as icon_house_solar_panel_corner;
+import 'icons/house_square.dart' as icon_house_square;
 import 'icons/house_star_corner.dart' as icon_house_star_corner;
 import 'icons/house_sun.dart' as icon_house_sun;
 import 'icons/house_sun_corner.dart' as icon_house_sun_corner;
@@ -984,6 +1094,9 @@ import 'icons/image_warning_corner.dart' as icon_image_warning_corner;
 import 'icons/images.dart' as icon_images;
 import 'icons/import.dart' as icon_import;
 import 'icons/inbox.dart' as icon_inbox;
+import 'icons/inbox_download.dart' as icon_inbox_download;
+import 'icons/inbox_upload.dart' as icon_inbox_upload;
+import 'icons/inboxes.dart' as icon_inboxes;
 import 'icons/incognito.dart' as icon_incognito;
 import 'icons/indent.dart' as icon_indent;
 import 'icons/infinity.dart' as icon_infinity;
@@ -998,20 +1111,30 @@ import 'icons/joystick.dart' as icon_joystick;
 import 'icons/kanban.dart' as icon_kanban;
 import 'icons/kettle.dart' as icon_kettle;
 import 'icons/key.dart' as icon_key;
+import 'icons/key_check_corner.dart' as icon_key_check_corner;
+import 'icons/key_clock_corner.dart' as icon_key_clock_corner;
+import 'icons/key_close_corner.dart' as icon_key_close_corner;
+import 'icons/key_off.dart' as icon_key_off;
+import 'icons/key_plus_corner.dart' as icon_key_plus_corner;
 import 'icons/key_sync_corner.dart' as icon_key_sync_corner;
 import 'icons/keyboard.dart' as icon_keyboard;
 import 'icons/keyframes.dart' as icon_keyframes;
+import 'icons/keyframes_alt.dart' as icon_keyframes_alt;
 import 'icons/kite.dart' as icon_kite;
 import 'icons/label.dart' as icon_label;
 import 'icons/ladder.dart' as icon_ladder;
+import 'icons/lake.dart' as icon_lake;
 import 'icons/lamp.dart' as icon_lamp;
 import 'icons/laptop.dart' as icon_laptop;
 import 'icons/laptop_user.dart' as icon_laptop_user;
 import 'icons/lasso.dart' as icon_lasso;
 import 'icons/latency.dart' as icon_latency;
+import 'icons/laurel_wreath.dart' as icon_laurel_wreath;
 import 'icons/layer.dart' as icon_layer;
 import 'icons/layers.dart' as icon_layers;
 import 'icons/layout_bento.dart' as icon_layout_bento;
+import 'icons/layout_board.dart' as icon_layout_board;
+import 'icons/layout_board_split.dart' as icon_layout_board_split;
 import 'icons/layout_template.dart' as icon_layout_template;
 import 'icons/leaf.dart' as icon_leaf;
 import 'icons/leaf_alt.dart' as icon_leaf_alt;
@@ -1058,6 +1181,7 @@ import 'icons/linkedin.dart' as icon_linkedin;
 import 'icons/linux.dart' as icon_linux;
 import 'icons/list_check.dart' as icon_list_check;
 import 'icons/list_checklist.dart' as icon_list_checklist;
+import 'icons/list_close.dart' as icon_list_close;
 import 'icons/list_collapse.dart' as icon_list_collapse;
 import 'icons/list_filter.dart' as icon_list_filter;
 import 'icons/list_filter_plus.dart' as icon_list_filter_plus;
@@ -1095,6 +1219,7 @@ import 'icons/log_in.dart' as icon_log_in;
 import 'icons/log_out.dart' as icon_log_out;
 import 'icons/logs.dart' as icon_logs;
 import 'icons/loop.dart' as icon_loop;
+import 'icons/lotus.dart' as icon_lotus;
 import 'icons/luggage.dart' as icon_luggage;
 import 'icons/luggage_conveyor.dart' as icon_luggage_conveyor;
 import 'icons/magic_wand.dart' as icon_magic_wand;
@@ -1105,6 +1230,7 @@ import 'icons/mail_check_corner.dart' as icon_mail_check_corner;
 import 'icons/mail_close.dart' as icon_mail_close;
 import 'icons/mail_close_corner.dart' as icon_mail_close_corner;
 import 'icons/mail_dot.dart' as icon_mail_dot;
+import 'icons/mail_dots.dart' as icon_mail_dots;
 import 'icons/mail_edit_corner.dart' as icon_mail_edit_corner;
 import 'icons/mail_help.dart' as icon_mail_help;
 import 'icons/mail_help_corner.dart' as icon_mail_help_corner;
@@ -1123,6 +1249,7 @@ import 'icons/mail_warning_corner.dart' as icon_mail_warning_corner;
 import 'icons/mailbox.dart' as icon_mailbox;
 import 'icons/mails.dart' as icon_mails;
 import 'icons/map.dart' as icon_map;
+import 'icons/map_map_pin_corner.dart' as icon_map_map_pin_corner;
 import 'icons/map_pin.dart' as icon_map_pin;
 import 'icons/map_pin_check.dart' as icon_map_pin_check;
 import 'icons/map_pin_check_corner.dart' as icon_map_pin_check_corner;
@@ -1178,8 +1305,12 @@ import 'icons/microphone_text.dart' as icon_microphone_text;
 import 'icons/microscope.dart' as icon_microscope;
 import 'icons/microwave.dart' as icon_microwave;
 import 'icons/minus.dart' as icon_minus;
+import 'icons/minus_small.dart' as icon_minus_small;
 import 'icons/mobile.dart' as icon_mobile;
 import 'icons/mobile_button.dart' as icon_mobile_button;
+import 'icons/mobile_chat_corner.dart' as icon_mobile_chat_corner;
+import 'icons/mobile_chat_corner_top_right.dart'
+    as icon_mobile_chat_corner_top_right;
 import 'icons/mobile_download_corner.dart' as icon_mobile_download_corner;
 import 'icons/mobile_foldable.dart' as icon_mobile_foldable;
 import 'icons/mobile_upload_corner.dart' as icon_mobile_upload_corner;
@@ -1204,6 +1335,7 @@ import 'icons/more_vertical.dart' as icon_more_vertical;
 import 'icons/mosque.dart' as icon_mosque;
 import 'icons/motion_sensor.dart' as icon_motion_sensor;
 import 'icons/motorbike.dart' as icon_motorbike;
+import 'icons/motorhome.dart' as icon_motorhome;
 import 'icons/mountain.dart' as icon_mountain;
 import 'icons/mouse.dart' as icon_mouse;
 import 'icons/move.dart' as icon_move;
@@ -1221,6 +1353,7 @@ import 'icons/music_notes_double.dart' as icon_music_notes_double;
 import 'icons/navigation.dart' as icon_navigation;
 import 'icons/navigation_alt.dart' as icon_navigation_alt;
 import 'icons/network.dart' as icon_network;
+import 'icons/network_hub.dart' as icon_network_hub;
 import 'icons/network_off.dart' as icon_network_off;
 import 'icons/network_ping.dart' as icon_network_ping;
 import 'icons/network_split.dart' as icon_network_split;
@@ -1317,6 +1450,7 @@ import 'icons/paperclip.dart' as icon_paperclip;
 import 'icons/paperclip_horizontal.dart' as icon_paperclip_horizontal;
 import 'icons/parachute.dart' as icon_parachute;
 import 'icons/paragraph.dart' as icon_paragraph;
+import 'icons/parallel.dart' as icon_parallel;
 import 'icons/parallelogram.dart' as icon_parallelogram;
 import 'icons/parasol.dart' as icon_parasol;
 import 'icons/parrot.dart' as icon_parrot;
@@ -1364,6 +1498,7 @@ import 'icons/pill.dart' as icon_pill;
 import 'icons/pin.dart' as icon_pin;
 import 'icons/pin_off.dart' as icon_pin_off;
 import 'icons/pinterest.dart' as icon_pinterest;
+import 'icons/pinwheel.dart' as icon_pinwheel;
 import 'icons/pipe_droplet.dart' as icon_pipe_droplet;
 import 'icons/pizza.dart' as icon_pizza;
 import 'icons/plane.dart' as icon_plane;
@@ -1375,6 +1510,7 @@ import 'icons/plane_takeoff_side.dart' as icon_plane_takeoff_side;
 import 'icons/planet.dart' as icon_planet;
 import 'icons/play.dart' as icon_play;
 import 'icons/play_pause.dart' as icon_play_pause;
+import 'icons/playground.dart' as icon_playground;
 import 'icons/playing_cards.dart' as icon_playing_cards;
 import 'icons/playlist.dart' as icon_playlist;
 import 'icons/plug.dart' as icon_plug;
@@ -1383,6 +1519,7 @@ import 'icons/plug_off.dart' as icon_plug_off;
 import 'icons/plug_zap.dart' as icon_plug_zap;
 import 'icons/plus.dart' as icon_plus;
 import 'icons/plus_minus.dart' as icon_plus_minus;
+import 'icons/plus_small.dart' as icon_plus_small;
 import 'icons/podcast.dart' as icon_podcast;
 import 'icons/podium.dart' as icon_podium;
 import 'icons/police_car.dart' as icon_police_car;
@@ -1396,6 +1533,7 @@ import 'icons/power.dart' as icon_power;
 import 'icons/presentation.dart' as icon_presentation;
 import 'icons/printer.dart' as icon_printer;
 import 'icons/prompt.dart' as icon_prompt;
+import 'icons/propeller.dart' as icon_propeller;
 import 'icons/puzzle.dart' as icon_puzzle;
 import 'icons/pyramid.dart' as icon_pyramid;
 import 'icons/qr_code.dart' as icon_qr_code;
@@ -1436,23 +1574,29 @@ import 'icons/repeat_one.dart' as icon_repeat_one;
 import 'icons/replace.dart' as icon_replace;
 import 'icons/reply_all.dart' as icon_reply_all;
 import 'icons/rewind.dart' as icon_rewind;
+import 'icons/river.dart' as icon_river;
 import 'icons/road.dart' as icon_road;
 import 'icons/robot.dart' as icon_robot;
 import 'icons/robot_vacuum.dart' as icon_robot_vacuum;
 import 'icons/rocket.dart' as icon_rocket;
 import 'icons/rocking_horse.dart' as icon_rocking_horse;
+import 'icons/rollback.dart' as icon_rollback;
+import 'icons/rollout.dart' as icon_rollout;
 import 'icons/rotate_left.dart' as icon_rotate_left;
 import 'icons/rotate_right.dart' as icon_rotate_right;
 import 'icons/route.dart' as icon_route;
 import 'icons/router.dart' as icon_router;
 import 'icons/row_minus.dart' as icon_row_minus;
 import 'icons/row_plus.dart' as icon_row_plus;
+import 'icons/rowing.dart' as icon_rowing;
 import 'icons/rows.dart' as icon_rows;
 import 'icons/rss.dart' as icon_rss;
 import 'icons/ruler.dart' as icon_ruler;
+import 'icons/ruler_measure.dart' as icon_ruler_measure;
 import 'icons/running.dart' as icon_running;
 import 'icons/sailboat.dart' as icon_sailboat;
 import 'icons/satellite_dish.dart' as icon_satellite_dish;
+import 'icons/sauna.dart' as icon_sauna;
 import 'icons/save.dart' as icon_save;
 import 'icons/save_check.dart' as icon_save_check;
 import 'icons/scale.dart' as icon_scale;
@@ -1496,6 +1640,7 @@ import 'icons/serverless.dart' as icon_serverless;
 import 'icons/settings.dart' as icon_settings;
 import 'icons/settings_alt.dart' as icon_settings_alt;
 import 'icons/settings_sparkle.dart' as icon_settings_sparkle;
+import 'icons/shadow.dart' as icon_shadow;
 import 'icons/shapes.dart' as icon_shapes;
 import 'icons/share.dart' as icon_share;
 import 'icons/share_alt.dart' as icon_share_alt;
@@ -1524,6 +1669,7 @@ import 'icons/shopping_cart_alt.dart' as icon_shopping_cart_alt;
 import 'icons/shovel.dart' as icon_shovel;
 import 'icons/shower.dart' as icon_shower;
 import 'icons/shrink.dart' as icon_shrink;
+import 'icons/shrink_alt.dart' as icon_shrink_alt;
 import 'icons/shuffle.dart' as icon_shuffle;
 import 'icons/signal_high.dart' as icon_signal_high;
 import 'icons/signal_low.dart' as icon_signal_low;
@@ -1534,6 +1680,7 @@ import 'icons/signpost.dart' as icon_signpost;
 import 'icons/silo.dart' as icon_silo;
 import 'icons/sim_card.dart' as icon_sim_card;
 import 'icons/siren.dart' as icon_siren;
+import 'icons/skiing.dart' as icon_skiing;
 import 'icons/skip_back.dart' as icon_skip_back;
 import 'icons/skip_back_15.dart' as icon_skip_back_15;
 import 'icons/skip_forward.dart' as icon_skip_forward;
@@ -1558,6 +1705,7 @@ import 'icons/soccer_ball.dart' as icon_soccer_ball;
 import 'icons/socket.dart' as icon_socket;
 import 'icons/sofa.dart' as icon_sofa;
 import 'icons/solar_panel.dart' as icon_solar_panel;
+import 'icons/solar_panel_sun.dart' as icon_solar_panel_sun;
 import 'icons/sort_a_z.dart' as icon_sort_a_z;
 import 'icons/sort_ascending.dart' as icon_sort_ascending;
 import 'icons/sort_descending.dart' as icon_sort_descending;
@@ -1572,6 +1720,7 @@ import 'icons/speedboat.dart' as icon_speedboat;
 import 'icons/spell_check.dart' as icon_spell_check;
 import 'icons/spinner.dart' as icon_spinner;
 import 'icons/spinner_rays.dart' as icon_spinner_rays;
+import 'icons/spinner_track.dart' as icon_spinner_track;
 import 'icons/spirit_level.dart' as icon_spirit_level;
 import 'icons/split.dart' as icon_split;
 import 'icons/spotify.dart' as icon_spotify;
@@ -1617,9 +1766,13 @@ import 'icons/square_dashed_square_top_left.dart'
     as icon_square_dashed_square_top_left;
 import 'icons/square_dashed_square_top_right.dart'
     as icon_square_dashed_square_top_right;
+import 'icons/square_dashed_square_top_right_arrow_up_right.dart'
+    as icon_square_dashed_square_top_right_arrow_up_right;
+import 'icons/square_dashed_terminal.dart' as icon_square_dashed_terminal;
 import 'icons/square_dot.dart' as icon_square_dot;
 import 'icons/square_droplet.dart' as icon_square_droplet;
 import 'icons/square_expand.dart' as icon_square_expand;
+import 'icons/square_hash.dart' as icon_square_hash;
 import 'icons/square_help.dart' as icon_square_help;
 import 'icons/square_info.dart' as icon_square_info;
 import 'icons/square_medium.dart' as icon_square_medium;
@@ -1627,12 +1780,15 @@ import 'icons/square_menu.dart' as icon_square_menu;
 import 'icons/square_minus.dart' as icon_square_minus;
 import 'icons/square_more_horizontal.dart' as icon_square_more_horizontal;
 import 'icons/square_more_vertical.dart' as icon_square_more_vertical;
+import 'icons/square_number_0.dart' as icon_square_number_0;
 import 'icons/square_parking.dart' as icon_square_parking;
 import 'icons/square_plus.dart' as icon_square_plus;
 import 'icons/square_small.dart' as icon_square_small;
 import 'icons/square_sparkle.dart' as icon_square_sparkle;
+import 'icons/square_text.dart' as icon_square_text;
 import 'icons/square_user.dart' as icon_square_user;
 import 'icons/square_warning.dart' as icon_square_warning;
+import 'icons/squares_plus.dart' as icon_squares_plus;
 import 'icons/squares_sparkle.dart' as icon_squares_sparkle;
 import 'icons/stairs.dart' as icon_stairs;
 import 'icons/stamp.dart' as icon_stamp;
@@ -1660,6 +1816,7 @@ import 'icons/sun_moon.dart' as icon_sun_moon;
 import 'icons/sunrise.dart' as icon_sunrise;
 import 'icons/sunset.dart' as icon_sunset;
 import 'icons/superscript.dart' as icon_superscript;
+import 'icons/surfing.dart' as icon_surfing;
 import 'icons/suspension_railway.dart' as icon_suspension_railway;
 import 'icons/suspension_railway_front.dart' as icon_suspension_railway_front;
 import 'icons/suv.dart' as icon_suv;
@@ -1698,6 +1855,7 @@ import 'icons/temperature_fahrenheit.dart' as icon_temperature_fahrenheit;
 import 'icons/temple.dart' as icon_temple;
 import 'icons/tennis_ball.dart' as icon_tennis_ball;
 import 'icons/tent.dart' as icon_tent;
+import 'icons/tent_tree.dart' as icon_tent_tree;
 import 'icons/terminal.dart' as icon_terminal;
 import 'icons/terminal_sparkle.dart' as icon_terminal_sparkle;
 import 'icons/test_tube.dart' as icon_test_tube;
@@ -1740,6 +1898,7 @@ import 'icons/toolbox.dart' as icon_toolbox;
 import 'icons/tooth.dart' as icon_tooth;
 import 'icons/tornado.dart' as icon_tornado;
 import 'icons/touchpad.dart' as icon_touchpad;
+import 'icons/towel.dart' as icon_towel;
 import 'icons/town_hall.dart' as icon_town_hall;
 import 'icons/traffic_cone.dart' as icon_traffic_cone;
 import 'icons/traffic_light.dart' as icon_traffic_light;
@@ -1759,6 +1918,7 @@ import 'icons/trash_full.dart' as icon_trash_full;
 import 'icons/tree.dart' as icon_tree;
 import 'icons/tree_palm.dart' as icon_tree_palm;
 import 'icons/tree_pine.dart' as icon_tree_pine;
+import 'icons/trees.dart' as icon_trees;
 import 'icons/trending_down.dart' as icon_trending_down;
 import 'icons/trending_up.dart' as icon_trending_up;
 import 'icons/triangle.dart' as icon_triangle;
@@ -1799,9 +1959,11 @@ import 'icons/user_edit_corner.dart' as icon_user_edit_corner;
 import 'icons/user_headset.dart' as icon_user_headset;
 import 'icons/user_help_corner.dart' as icon_user_help_corner;
 import 'icons/user_info_corner.dart' as icon_user_info_corner;
+import 'icons/user_link_corner.dart' as icon_user_link_corner;
 import 'icons/user_list.dart' as icon_user_list;
 import 'icons/user_lock_corner.dart' as icon_user_lock_corner;
 import 'icons/user_minus_corner.dart' as icon_user_minus_corner;
+import 'icons/user_off.dart' as icon_user_off;
 import 'icons/user_pause_corner.dart' as icon_user_pause_corner;
 import 'icons/user_phone_corner.dart' as icon_user_phone_corner;
 import 'icons/user_pin_corner.dart' as icon_user_pin_corner;
@@ -1819,6 +1981,7 @@ import 'icons/users_group.dart' as icon_users_group;
 import 'icons/utensils.dart' as icon_utensils;
 import 'icons/vacuum_cleaner.dart' as icon_vacuum_cleaner;
 import 'icons/valve.dart' as icon_valve;
+import 'icons/van.dart' as icon_van;
 import 'icons/variable.dart' as icon_variable;
 import 'icons/vault.dart' as icon_vault;
 import 'icons/vector_square.dart' as icon_vector_square;
@@ -1839,14 +2002,17 @@ import 'icons/volume_off.dart' as icon_volume_off;
 import 'icons/volume_plus.dart' as icon_volume_plus;
 import 'icons/volume_text.dart' as icon_volume_text;
 import 'icons/vr_headset.dart' as icon_vr_headset;
+import 'icons/walking.dart' as icon_walking;
 import 'icons/wallbox.dart' as icon_wallbox;
 import 'icons/wallet.dart' as icon_wallet;
 import 'icons/warehouse.dart' as icon_warehouse;
 import 'icons/warning.dart' as icon_warning;
 import 'icons/washing_machine.dart' as icon_washing_machine;
+import 'icons/waste_water.dart' as icon_waste_water;
 import 'icons/watch.dart' as icon_watch;
 import 'icons/water_heater.dart' as icon_water_heater;
 import 'icons/wave_sine.dart' as icon_wave_sine;
+import 'icons/wave_sine_line.dart' as icon_wave_sine_line;
 import 'icons/waveform.dart' as icon_waveform;
 import 'icons/waveform_sparkle.dart' as icon_waveform_sparkle;
 import 'icons/waves.dart' as icon_waves;
@@ -1865,6 +2031,7 @@ import 'icons/webhook.dart' as icon_webhook;
 import 'icons/websocket.dart' as icon_websocket;
 import 'icons/weight.dart' as icon_weight;
 import 'icons/whatsapp.dart' as icon_whatsapp;
+import 'icons/wheat.dart' as icon_wheat;
 import 'icons/wheelchair.dart' as icon_wheelchair;
 import 'icons/wifi_high.dart' as icon_wifi_high;
 import 'icons/wifi_low.dart' as icon_wifi_low;
@@ -1946,6 +2113,37 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: agent.
   static const CoolIconData agent = icon_agent.agent;
+
+  /// Upstream icon name: agent-check-corner.
+  static const CoolIconData agentCheckCorner =
+      icon_agent_check_corner.agentCheckCorner;
+
+  /// Upstream icon name: agent-clock-corner.
+  static const CoolIconData agentClockCorner =
+      icon_agent_clock_corner.agentClockCorner;
+
+  /// Upstream icon name: agent-close-corner.
+  static const CoolIconData agentCloseCorner =
+      icon_agent_close_corner.agentCloseCorner;
+
+  /// Upstream icon name: agent-pause-corner.
+  static const CoolIconData agentPauseCorner =
+      icon_agent_pause_corner.agentPauseCorner;
+
+  /// Upstream icon name: agent-plus-corner.
+  static const CoolIconData agentPlusCorner =
+      icon_agent_plus_corner.agentPlusCorner;
+
+  /// Upstream icon name: agent-sync-corner.
+  static const CoolIconData agentSyncCorner =
+      icon_agent_sync_corner.agentSyncCorner;
+
+  /// Upstream icon name: agent-warning-corner.
+  static const CoolIconData agentWarningCorner =
+      icon_agent_warning_corner.agentWarningCorner;
+
+  /// Upstream icon name: agents.
+  static const CoolIconData agents = icon_agents.agents;
 
   /// Upstream icon name: air-conditioner.
   static const CoolIconData airConditioner =
@@ -2049,6 +2247,14 @@ abstract final class CoolIcons {
   /// Upstream icon name: arrow-big-right.
   static const CoolIconData arrowBigRight = icon_arrow_big_right.arrowBigRight;
 
+  /// Upstream icon name: arrow-big-turn-up-left.
+  static const CoolIconData arrowBigTurnUpLeft =
+      icon_arrow_big_turn_up_left.arrowBigTurnUpLeft;
+
+  /// Upstream icon name: arrow-big-turn-up-right.
+  static const CoolIconData arrowBigTurnUpRight =
+      icon_arrow_big_turn_up_right.arrowBigTurnUpRight;
+
   /// Upstream icon name: arrow-big-up.
   static const CoolIconData arrowBigUp = icon_arrow_big_up.arrowBigUp;
 
@@ -2145,6 +2351,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: arrow-right-to-line.
   static const CoolIconData arrowRightToLine =
       icon_arrow_right_to_line.arrowRightToLine;
+
+  /// Upstream icon name: arrow-scatter.
+  static const CoolIconData arrowScatter = icon_arrow_scatter.arrowScatter;
 
   /// Upstream icon name: arrow-turn-down-left.
   static const CoolIconData arrowTurnDownLeft =
@@ -2361,6 +2570,12 @@ abstract final class CoolIcons {
   /// Upstream icon name: bike.
   static const CoolIconData bike = icon_bike.bike;
 
+  /// Upstream icon name: bike-mountain.
+  static const CoolIconData bikeMountain = icon_bike_mountain.bikeMountain;
+
+  /// Upstream icon name: bike-rider.
+  static const CoolIconData bikeRider = icon_bike_rider.bikeRider;
+
   /// Upstream icon name: billboard.
   static const CoolIconData billboard = icon_billboard.billboard;
 
@@ -2381,6 +2596,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: blockquote.
   static const CoolIconData blockquote = icon_blockquote.blockquote;
+
+  /// Upstream icon name: blockquote-alt.
+  static const CoolIconData blockquoteAlt = icon_blockquote_alt.blockquoteAlt;
 
   /// Upstream icon name: blocks.
   static const CoolIconData blocks = icon_blocks.blocks;
@@ -2509,9 +2727,15 @@ abstract final class CoolIcons {
   /// Upstream icon name: building-4.
   static const CoolIconData building4 = icon_building_4.building4;
 
+  /// Upstream icon name: building-5.
+  static const CoolIconData building5 = icon_building_5.building5;
+
   /// Upstream icon name: building-apartment.
   static const CoolIconData buildingApartment =
       icon_building_apartment.buildingApartment;
+
+  /// Upstream icon name: building-arch.
+  static const CoolIconData buildingArch = icon_building_arch.buildingArch;
 
   /// Upstream icon name: building-dome.
   static const CoolIconData buildingDome = icon_building_dome.buildingDome;
@@ -2519,6 +2743,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: building-office.
   static const CoolIconData buildingOffice =
       icon_building_office.buildingOffice;
+
+  /// Upstream icon name: building-tree.
+  static const CoolIconData buildingTree = icon_building_tree.buildingTree;
 
   /// Upstream icon name: bulb.
   static const CoolIconData bulb = icon_bulb.bulb;
@@ -2540,6 +2767,12 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: butterfly.
   static const CoolIconData butterfly = icon_butterfly.butterfly;
+
+  /// Upstream icon name: cabin.
+  static const CoolIconData cabin = icon_cabin.cabin;
+
+  /// Upstream icon name: cabin-alt.
+  static const CoolIconData cabinAlt = icon_cabin_alt.cabinAlt;
 
   /// Upstream icon name: cable.
   static const CoolIconData cable = icon_cable.cable;
@@ -2585,6 +2818,10 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: calendar-dot.
   static const CoolIconData calendarDot = icon_calendar_dot.calendarDot;
+
+  /// Upstream icon name: calendar-dot-corner.
+  static const CoolIconData calendarDotCorner =
+      icon_calendar_dot_corner.calendarDotCorner;
 
   /// Upstream icon name: calendar-edit.
   static const CoolIconData calendarEdit = icon_calendar_edit.calendarEdit;
@@ -2686,11 +2923,17 @@ abstract final class CoolIcons {
   static const CoolIconData carElectricSide =
       icon_car_electric_side.carElectricSide;
 
+  /// Upstream icon name: car-roof-tent.
+  static const CoolIconData carRoofTent = icon_car_roof_tent.carRoofTent;
+
   /// Upstream icon name: car-side.
   static const CoolIconData carSide = icon_car_side.carSide;
 
   /// Upstream icon name: caravan.
   static const CoolIconData caravan = icon_caravan.caravan;
+
+  /// Upstream icon name: cards.
+  static const CoolIconData cards = icon_cards.cards;
 
   /// Upstream icon name: caret-down.
   static const CoolIconData caretDown = icon_caret_down.caretDown;
@@ -3051,6 +3294,12 @@ abstract final class CoolIcons {
   static const CoolIconData chatWarningCorner =
       icon_chat_warning_corner.chatWarningCorner;
 
+  /// Upstream icon name: chat-zap.
+  static const CoolIconData chatZap = icon_chat_zap.chatZap;
+
+  /// Upstream icon name: chat-zap-corner.
+  static const CoolIconData chatZapCorner = icon_chat_zap_corner.chatZapCorner;
+
   /// Upstream icon name: check.
   static const CoolIconData check = icon_check.check;
 
@@ -3059,6 +3308,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: check-large.
   static const CoolIconData checkLarge = icon_check_large.checkLarge;
+
+  /// Upstream icon name: check-small.
+  static const CoolIconData checkSmall = icon_check_small.checkSmall;
 
   /// Upstream icon name: checkbox.
   static const CoolIconData checkbox = icon_checkbox.checkbox;
@@ -3318,6 +3570,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: circle-dot.
   static const CoolIconData circleDot = icon_circle_dot.circleDot;
 
+  /// Upstream icon name: circle-dotted.
+  static const CoolIconData circleDotted = icon_circle_dotted.circleDotted;
+
   /// Upstream icon name: circle-droplet.
   static const CoolIconData circleDroplet = icon_circle_droplet.circleDroplet;
 
@@ -3341,6 +3596,9 @@ abstract final class CoolIcons {
   static const CoolIconData circleMoreVertical =
       icon_circle_more_vertical.circleMoreVertical;
 
+  /// Upstream icon name: circle-parking.
+  static const CoolIconData circleParking = icon_circle_parking.circleParking;
+
   /// Upstream icon name: circle-pause.
   static const CoolIconData circlePause = icon_circle_pause.circlePause;
 
@@ -3361,6 +3619,17 @@ abstract final class CoolIcons {
   /// Upstream icon name: circle-progress-three-quarter.
   static const CoolIconData circleProgressThreeQuarter =
       icon_circle_progress_three_quarter.circleProgressThreeQuarter;
+
+  /// Upstream icon name: circle-reload.
+  static const CoolIconData circleReload = icon_circle_reload.circleReload;
+
+  /// Upstream icon name: circle-skip-back.
+  static const CoolIconData circleSkipBack =
+      icon_circle_skip_back.circleSkipBack;
+
+  /// Upstream icon name: circle-skip-forward.
+  static const CoolIconData circleSkipForward =
+      icon_circle_skip_forward.circleSkipForward;
 
   /// Upstream icon name: circle-slash.
   static const CoolIconData circleSlash = icon_circle_slash.circleSlash;
@@ -3391,6 +3660,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: clapperboard.
   static const CoolIconData clapperboard = icon_clapperboard.clapperboard;
+
+  /// Upstream icon name: climbing.
+  static const CoolIconData climbing = icon_climbing.climbing;
 
   /// Upstream icon name: clipboard.
   static const CoolIconData clipboard = icon_clipboard.clipboard;
@@ -3632,6 +3904,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: code.
   static const CoolIconData code = icon_code.code;
 
+  /// Upstream icon name: code-alt.
+  static const CoolIconData codeAlt = icon_code_alt.codeAlt;
+
   /// Upstream icon name: code-block.
   static const CoolIconData codeBlock = icon_code_block.codeBlock;
 
@@ -3653,6 +3928,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: coins.
   static const CoolIconData coins = icon_coins.coins;
 
+  /// Upstream icon name: coins-stack.
+  static const CoolIconData coinsStack = icon_coins_stack.coinsStack;
+
   /// Upstream icon name: column-minus.
   static const CoolIconData columnMinus = icon_column_minus.columnMinus;
 
@@ -3671,12 +3949,42 @@ abstract final class CoolIcons {
   /// Upstream icon name: compass.
   static const CoolIconData compass = icon_compass.compass;
 
+  /// Upstream icon name: compass-down.
+  static const CoolIconData compassDown = icon_compass_down.compassDown;
+
+  /// Upstream icon name: compass-down-left.
+  static const CoolIconData compassDownLeft =
+      icon_compass_down_left.compassDownLeft;
+
+  /// Upstream icon name: compass-down-right.
+  static const CoolIconData compassDownRight =
+      icon_compass_down_right.compassDownRight;
+
+  /// Upstream icon name: compass-left.
+  static const CoolIconData compassLeft = icon_compass_left.compassLeft;
+
+  /// Upstream icon name: compass-right.
+  static const CoolIconData compassRight = icon_compass_right.compassRight;
+
+  /// Upstream icon name: compass-up.
+  static const CoolIconData compassUp = icon_compass_up.compassUp;
+
+  /// Upstream icon name: compass-up-left.
+  static const CoolIconData compassUpLeft = icon_compass_up_left.compassUpLeft;
+
+  /// Upstream icon name: compass-up-right.
+  static const CoolIconData compassUpRight =
+      icon_compass_up_right.compassUpRight;
+
   /// Upstream icon name: component.
   static const CoolIconData component = icon_component.component;
 
   /// Upstream icon name: component-instance.
   static const CoolIconData componentInstance =
       icon_component_instance.componentInstance;
+
+  /// Upstream icon name: concierge-bell.
+  static const CoolIconData conciergeBell = icon_concierge_bell.conciergeBell;
 
   /// Upstream icon name: contacts.
   static const CoolIconData contacts = icon_contacts.contacts;
@@ -3860,6 +4168,10 @@ abstract final class CoolIcons {
   /// Upstream icon name: cursor-click.
   static const CoolIconData cursorClick = icon_cursor_click.cursorClick;
 
+  /// Upstream icon name: cursor-click-alt.
+  static const CoolIconData cursorClickAlt =
+      icon_cursor_click_alt.cursorClickAlt;
+
   /// Upstream icon name: cursor-not-allowed.
   static const CoolIconData cursorNotAllowed =
       icon_cursor_not_allowed.cursorNotAllowed;
@@ -4034,6 +4346,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: doorbell.
   static const CoolIconData doorbell = icon_doorbell.doorbell;
 
+  /// Upstream icon name: dot.
+  static const CoolIconData dot = icon_dot.dot;
+
   /// Upstream icon name: download.
   static const CoolIconData download = icon_download.download;
 
@@ -4140,6 +4455,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: expand.
   static const CoolIconData expand = icon_expand.expand;
 
+  /// Upstream icon name: expand-alt.
+  static const CoolIconData expandAlt = icon_expand_alt.expandAlt;
+
   /// Upstream icon name: export.
   static const CoolIconData exportIcon = icon_export.exportIcon;
 
@@ -4152,6 +4470,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: eye.
   static const CoolIconData eye = icon_eye.eye;
+
+  /// Upstream icon name: eye-closed.
+  static const CoolIconData eyeClosed = icon_eye_closed.eyeClosed;
 
   /// Upstream icon name: eye-off.
   static const CoolIconData eyeOff = icon_eye_off.eyeOff;
@@ -4176,6 +4497,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: face-smile.
   static const CoolIconData faceSmile = icon_face_smile.faceSmile;
+
+  /// Upstream icon name: face-smile-beam.
+  static const CoolIconData faceSmileBeam = icon_face_smile_beam.faceSmileBeam;
 
   /// Upstream icon name: face-smile-minus-corner.
   static const CoolIconData faceSmileMinusCorner =
@@ -4227,6 +4551,15 @@ abstract final class CoolIcons {
   /// Upstream icon name: file-archive.
   static const CoolIconData fileArchive = icon_file_archive.fileArchive;
 
+  /// Upstream icon name: file-braces.
+  static const CoolIconData fileBraces = icon_file_braces.fileBraces;
+
+  /// Upstream icon name: file-c.
+  static const CoolIconData fileC = icon_file_c.fileC;
+
+  /// Upstream icon name: file-chart.
+  static const CoolIconData fileChart = icon_file_chart.fileChart;
+
   /// Upstream icon name: file-check.
   static const CoolIconData fileCheck = icon_file_check.fileCheck;
 
@@ -4248,6 +4581,25 @@ abstract final class CoolIcons {
   /// Upstream icon name: file-code.
   static const CoolIconData fileCode = icon_file_code.fileCode;
 
+  /// Upstream icon name: file-cpp.
+  static const CoolIconData fileCpp = icon_file_cpp.fileCpp;
+
+  /// Upstream icon name: file-cs.
+  static const CoolIconData fileCs = icon_file_cs.fileCs;
+
+  /// Upstream icon name: file-css.
+  static const CoolIconData fileCss = icon_file_css.fileCss;
+
+  /// Upstream icon name: file-csv.
+  static const CoolIconData fileCsv = icon_file_csv.fileCsv;
+
+  /// Upstream icon name: file-currency-euro.
+  static const CoolIconData fileCurrencyEuro =
+      icon_file_currency_euro.fileCurrencyEuro;
+
+  /// Upstream icon name: file-doc.
+  static const CoolIconData fileDoc = icon_file_doc.fileDoc;
+
   /// Upstream icon name: file-download.
   static const CoolIconData fileDownload = icon_file_download.fileDownload;
 
@@ -4262,6 +4614,15 @@ abstract final class CoolIcons {
   static const CoolIconData fileEditCorner =
       icon_file_edit_corner.fileEditCorner;
 
+  /// Upstream icon name: file-env.
+  static const CoolIconData fileEnv = icon_file_env.fileEnv;
+
+  /// Upstream icon name: file-gif.
+  static const CoolIconData fileGif = icon_file_gif.fileGif;
+
+  /// Upstream icon name: file-go.
+  static const CoolIconData fileGo = icon_file_go.fileGo;
+
   /// Upstream icon name: file-help.
   static const CoolIconData fileHelp = icon_file_help.fileHelp;
 
@@ -4269,9 +4630,30 @@ abstract final class CoolIcons {
   static const CoolIconData fileHelpCorner =
       icon_file_help_corner.fileHelpCorner;
 
+  /// Upstream icon name: file-html.
+  static const CoolIconData fileHtml = icon_file_html.fileHtml;
+
+  /// Upstream icon name: file-image.
+  static const CoolIconData fileImage = icon_file_image.fileImage;
+
+  /// Upstream icon name: file-jpg.
+  static const CoolIconData fileJpg = icon_file_jpg.fileJpg;
+
+  /// Upstream icon name: file-js.
+  static const CoolIconData fileJs = icon_file_js.fileJs;
+
+  /// Upstream icon name: file-jsx.
+  static const CoolIconData fileJsx = icon_file_jsx.fileJsx;
+
   /// Upstream icon name: file-lock-corner.
   static const CoolIconData fileLockCorner =
       icon_file_lock_corner.fileLockCorner;
+
+  /// Upstream icon name: file-md.
+  static const CoolIconData fileMd = icon_file_md.fileMd;
+
+  /// Upstream icon name: file-mdx.
+  static const CoolIconData fileMdx = icon_file_mdx.fileMdx;
 
   /// Upstream icon name: file-minus.
   static const CoolIconData fileMinus = icon_file_minus.fileMinus;
@@ -4280,12 +4662,27 @@ abstract final class CoolIcons {
   static const CoolIconData fileMinusCorner =
       icon_file_minus_corner.fileMinusCorner;
 
+  /// Upstream icon name: file-mov.
+  static const CoolIconData fileMov = icon_file_mov.fileMov;
+
+  /// Upstream icon name: file-mp3.
+  static const CoolIconData fileMp3 = icon_file_mp3.fileMp3;
+
+  /// Upstream icon name: file-mp4.
+  static const CoolIconData fileMp4 = icon_file_mp4.fileMp4;
+
+  /// Upstream icon name: file-music-note.
+  static const CoolIconData fileMusicNote = icon_file_music_note.fileMusicNote;
+
   /// Upstream icon name: file-off.
   static const CoolIconData fileOff = icon_file_off.fileOff;
 
   /// Upstream icon name: file-pause-corner.
   static const CoolIconData filePauseCorner =
       icon_file_pause_corner.filePauseCorner;
+
+  /// Upstream icon name: file-pdf.
+  static const CoolIconData filePdf = icon_file_pdf.filePdf;
 
   /// Upstream icon name: file-percent.
   static const CoolIconData filePercent = icon_file_percent.filePercent;
@@ -4298,8 +4695,14 @@ abstract final class CoolIcons {
   static const CoolIconData filePhoneCorner =
       icon_file_phone_corner.filePhoneCorner;
 
+  /// Upstream icon name: file-php.
+  static const CoolIconData filePhp = icon_file_php.filePhp;
+
   /// Upstream icon name: file-pin-corner.
   static const CoolIconData filePinCorner = icon_file_pin_corner.filePinCorner;
+
+  /// Upstream icon name: file-play.
+  static const CoolIconData filePlay = icon_file_play.filePlay;
 
   /// Upstream icon name: file-plus.
   static const CoolIconData filePlus = icon_file_plus.filePlus;
@@ -4307,6 +4710,25 @@ abstract final class CoolIcons {
   /// Upstream icon name: file-plus-corner.
   static const CoolIconData filePlusCorner =
       icon_file_plus_corner.filePlusCorner;
+
+  /// Upstream icon name: file-png.
+  static const CoolIconData filePng = icon_file_png.filePng;
+
+  /// Upstream icon name: file-ppt.
+  static const CoolIconData filePpt = icon_file_ppt.filePpt;
+
+  /// Upstream icon name: file-presentation.
+  static const CoolIconData filePresentation =
+      icon_file_presentation.filePresentation;
+
+  /// Upstream icon name: file-py.
+  static const CoolIconData filePy = icon_file_py.filePy;
+
+  /// Upstream icon name: file-rb.
+  static const CoolIconData fileRb = icon_file_rb.fileRb;
+
+  /// Upstream icon name: file-rs.
+  static const CoolIconData fileRs = icon_file_rs.fileRs;
 
   /// Upstream icon name: file-search.
   static const CoolIconData fileSearch = icon_file_search.fileSearch;
@@ -4318,6 +4740,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: file-settings-corner.
   static const CoolIconData fileSettingsCorner =
       icon_file_settings_corner.fileSettingsCorner;
+
+  /// Upstream icon name: file-sh.
+  static const CoolIconData fileSh = icon_file_sh.fileSh;
 
   /// Upstream icon name: file-share-corner.
   static const CoolIconData fileShareCorner =
@@ -4341,9 +4766,15 @@ abstract final class CoolIcons {
   static const CoolIconData fileSpreadsheet =
       icon_file_spreadsheet.fileSpreadsheet;
 
+  /// Upstream icon name: file-sql.
+  static const CoolIconData fileSql = icon_file_sql.fileSql;
+
   /// Upstream icon name: file-star-corner.
   static const CoolIconData fileStarCorner =
       icon_file_star_corner.fileStarCorner;
+
+  /// Upstream icon name: file-svg.
+  static const CoolIconData fileSvg = icon_file_svg.fileSvg;
 
   /// Upstream icon name: file-sync-corner.
   static const CoolIconData fileSyncCorner =
@@ -4351,6 +4782,15 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: file-text.
   static const CoolIconData fileText = icon_file_text.fileText;
+
+  /// Upstream icon name: file-ts.
+  static const CoolIconData fileTs = icon_file_ts.fileTs;
+
+  /// Upstream icon name: file-tsx.
+  static const CoolIconData fileTsx = icon_file_tsx.fileTsx;
+
+  /// Upstream icon name: file-txt.
+  static const CoolIconData fileTxt = icon_file_txt.fileTxt;
 
   /// Upstream icon name: file-type.
   static const CoolIconData fileType = icon_file_type.fileType;
@@ -4362,6 +4802,12 @@ abstract final class CoolIcons {
   static const CoolIconData fileUploadCorner =
       icon_file_upload_corner.fileUploadCorner;
 
+  /// Upstream icon name: file-vector.
+  static const CoolIconData fileVector = icon_file_vector.fileVector;
+
+  /// Upstream icon name: file-vue.
+  static const CoolIconData fileVue = icon_file_vue.fileVue;
+
   /// Upstream icon name: file-warning.
   static const CoolIconData fileWarning = icon_file_warning.fileWarning;
 
@@ -4369,8 +4815,26 @@ abstract final class CoolIcons {
   static const CoolIconData fileWarningCorner =
       icon_file_warning_corner.fileWarningCorner;
 
+  /// Upstream icon name: file-wav.
+  static const CoolIconData fileWav = icon_file_wav.fileWav;
+
+  /// Upstream icon name: file-waveform.
+  static const CoolIconData fileWaveform = icon_file_waveform.fileWaveform;
+
+  /// Upstream icon name: file-xls.
+  static const CoolIconData fileXls = icon_file_xls.fileXls;
+
+  /// Upstream icon name: file-xml.
+  static const CoolIconData fileXml = icon_file_xml.fileXml;
+
+  /// Upstream icon name: file-yml.
+  static const CoolIconData fileYml = icon_file_yml.fileYml;
+
   /// Upstream icon name: file-zap-corner.
   static const CoolIconData fileZapCorner = icon_file_zap_corner.fileZapCorner;
+
+  /// Upstream icon name: file-zip.
+  static const CoolIconData fileZip = icon_file_zip.fileZip;
 
   /// Upstream icon name: files.
   static const CoolIconData files = icon_files.files;
@@ -4411,6 +4875,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: flag.
   static const CoolIconData flag = icon_flag.flag;
+
+  /// Upstream icon name: flag-check.
+  static const CoolIconData flagCheck = icon_flag_check.flagCheck;
 
   /// Upstream icon name: flag-checkered.
   static const CoolIconData flagCheckered = icon_flag_checkered.flagCheckered;
@@ -4507,6 +4974,9 @@ abstract final class CoolIcons {
   static const CoolIconData folderHelpCorner =
       icon_folder_help_corner.folderHelpCorner;
 
+  /// Upstream icon name: folder-image.
+  static const CoolIconData folderImage = icon_folder_image.folderImage;
+
   /// Upstream icon name: folder-lock-corner.
   static const CoolIconData folderLockCorner =
       icon_folder_lock_corner.folderLockCorner;
@@ -4518,6 +4988,10 @@ abstract final class CoolIcons {
   static const CoolIconData folderMinusCorner =
       icon_folder_minus_corner.folderMinusCorner;
 
+  /// Upstream icon name: folder-music-note.
+  static const CoolIconData folderMusicNote =
+      icon_folder_music_note.folderMusicNote;
+
   /// Upstream icon name: folder-open.
   static const CoolIconData folderOpen = icon_folder_open.folderOpen;
 
@@ -4528,6 +5002,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: folder-pin-corner.
   static const CoolIconData folderPinCorner =
       icon_folder_pin_corner.folderPinCorner;
+
+  /// Upstream icon name: folder-play.
+  static const CoolIconData folderPlay = icon_folder_play.folderPlay;
 
   /// Upstream icon name: folder-plus.
   static const CoolIconData folderPlus = icon_folder_plus.folderPlus;
@@ -4644,6 +5121,15 @@ abstract final class CoolIcons {
   /// Upstream icon name: gauge.
   static const CoolIconData gauge = icon_gauge.gauge;
 
+  /// Upstream icon name: gauge-high.
+  static const CoolIconData gaugeHigh = icon_gauge_high.gaugeHigh;
+
+  /// Upstream icon name: gauge-low.
+  static const CoolIconData gaugeLow = icon_gauge_low.gaugeLow;
+
+  /// Upstream icon name: gauge-medium.
+  static const CoolIconData gaugeMedium = icon_gauge_medium.gaugeMedium;
+
   /// Upstream icon name: gavel.
   static const CoolIconData gavel = icon_gavel.gavel;
 
@@ -4661,6 +5147,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: gift.
   static const CoolIconData gift = icon_gift.gift;
+
+  /// Upstream icon name: gift-card.
+  static const CoolIconData giftCard = icon_gift_card.giftCard;
 
   /// Upstream icon name: git-branch.
   static const CoolIconData gitBranch = icon_git_branch.gitBranch;
@@ -4717,6 +5206,14 @@ abstract final class CoolIcons {
   /// Upstream icon name: globe.
   static const CoolIconData globe = icon_globe.globe;
 
+  /// Upstream icon name: globe-check-corner.
+  static const CoolIconData globeCheckCorner =
+      icon_globe_check_corner.globeCheckCorner;
+
+  /// Upstream icon name: globe-close-corner.
+  static const CoolIconData globeCloseCorner =
+      icon_globe_close_corner.globeCloseCorner;
+
   /// Upstream icon name: globe-dots.
   static const CoolIconData globeDots = icon_globe_dots.globeDots;
 
@@ -4731,6 +5228,9 @@ abstract final class CoolIcons {
   static const CoolIconData globeSearchCorner =
       icon_globe_search_corner.globeSearchCorner;
 
+  /// Upstream icon name: globe-stand.
+  static const CoolIconData globeStand = icon_globe_stand.globeStand;
+
   /// Upstream icon name: golf.
   static const CoolIconData golf = icon_golf.golf;
 
@@ -4743,11 +5243,17 @@ abstract final class CoolIcons {
   /// Upstream icon name: graphics-card.
   static const CoolIconData graphicsCard = icon_graphics_card.graphicsCard;
 
+  /// Upstream icon name: grass.
+  static const CoolIconData grass = icon_grass.grass;
+
   /// Upstream icon name: grid.
   static const CoolIconData grid = icon_grid.grid;
 
   /// Upstream icon name: grid-alt.
   static const CoolIconData gridAlt = icon_grid_alt.gridAlt;
+
+  /// Upstream icon name: grill.
+  static const CoolIconData grill = icon_grill.grill;
 
   /// Upstream icon name: group.
   static const CoolIconData group = icon_group.group;
@@ -4775,6 +5281,10 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: hand-pointer.
   static const CoolIconData handPointer = icon_hand_pointer.handPointer;
+
+  /// Upstream icon name: hand-pointer-click.
+  static const CoolIconData handPointerClick =
+      icon_hand_pointer_click.handPointerClick;
 
   /// Upstream icon name: hand-wave.
   static const CoolIconData handWave = icon_hand_wave.handWave;
@@ -4903,6 +5413,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: highlighter.
   static const CoolIconData highlighter = icon_highlighter.highlighter;
 
+  /// Upstream icon name: hiking.
+  static const CoolIconData hiking = icon_hiking.hiking;
+
   /// Upstream icon name: history.
   static const CoolIconData history = icon_history.history;
 
@@ -4911,6 +5424,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: hospital.
   static const CoolIconData hospital = icon_hospital.hospital;
+
+  /// Upstream icon name: hot-tub.
+  static const CoolIconData hotTub = icon_hot_tub.hotTub;
 
   /// Upstream icon name: hotel.
   static const CoolIconData hotel = icon_hotel.hotel;
@@ -4955,6 +5471,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: house-check-corner.
   static const CoolIconData houseCheckCorner =
       icon_house_check_corner.houseCheckCorner;
+
+  /// Upstream icon name: house-circle.
+  static const CoolIconData houseCircle = icon_house_circle.houseCircle;
 
   /// Upstream icon name: house-close.
   static const CoolIconData houseClose = icon_house_close.houseClose;
@@ -5023,7 +5542,7 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: house-pin-corner.
   static const CoolIconData housePinCorner =
-      icon_house_pin_corner.housePinCorner;
+      icon_house_map_pin_corner.houseMapPinCorner;
 
   /// Upstream icon name: house-plus.
   static const CoolIconData housePlus = icon_house_plus.housePlus;
@@ -5057,6 +5576,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: house-solar-panel-corner.
   static const CoolIconData houseSolarPanelCorner =
       icon_house_solar_panel_corner.houseSolarPanelCorner;
+
+  /// Upstream icon name: house-square.
+  static const CoolIconData houseSquare = icon_house_square.houseSquare;
 
   /// Upstream icon name: house-star-corner.
   static const CoolIconData houseStarCorner =
@@ -5209,6 +5731,15 @@ abstract final class CoolIcons {
   /// Upstream icon name: inbox.
   static const CoolIconData inbox = icon_inbox.inbox;
 
+  /// Upstream icon name: inbox-download.
+  static const CoolIconData inboxDownload = icon_inbox_download.inboxDownload;
+
+  /// Upstream icon name: inbox-upload.
+  static const CoolIconData inboxUpload = icon_inbox_upload.inboxUpload;
+
+  /// Upstream icon name: inboxes.
+  static const CoolIconData inboxes = icon_inboxes.inboxes;
+
   /// Upstream icon name: incognito.
   static const CoolIconData incognito = icon_incognito.incognito;
 
@@ -5251,6 +5782,24 @@ abstract final class CoolIcons {
   /// Upstream icon name: key.
   static const CoolIconData key = icon_key.key;
 
+  /// Upstream icon name: key-check-corner.
+  static const CoolIconData keyCheckCorner =
+      icon_key_check_corner.keyCheckCorner;
+
+  /// Upstream icon name: key-clock-corner.
+  static const CoolIconData keyClockCorner =
+      icon_key_clock_corner.keyClockCorner;
+
+  /// Upstream icon name: key-close-corner.
+  static const CoolIconData keyCloseCorner =
+      icon_key_close_corner.keyCloseCorner;
+
+  /// Upstream icon name: key-off.
+  static const CoolIconData keyOff = icon_key_off.keyOff;
+
+  /// Upstream icon name: key-plus-corner.
+  static const CoolIconData keyPlusCorner = icon_key_plus_corner.keyPlusCorner;
+
   /// Upstream icon name: key-sync-corner.
   static const CoolIconData keySyncCorner = icon_key_sync_corner.keySyncCorner;
 
@@ -5260,6 +5809,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: keyframes.
   static const CoolIconData keyframes = icon_keyframes.keyframes;
 
+  /// Upstream icon name: keyframes-alt.
+  static const CoolIconData keyframesAlt = icon_keyframes_alt.keyframesAlt;
+
   /// Upstream icon name: kite.
   static const CoolIconData kite = icon_kite.kite;
 
@@ -5268,6 +5820,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: ladder.
   static const CoolIconData ladder = icon_ladder.ladder;
+
+  /// Upstream icon name: lake.
+  static const CoolIconData lake = icon_lake.lake;
 
   /// Upstream icon name: lamp.
   static const CoolIconData lamp = icon_lamp.lamp;
@@ -5284,6 +5839,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: latency.
   static const CoolIconData latency = icon_latency.latency;
 
+  /// Upstream icon name: laurel-wreath.
+  static const CoolIconData laurelWreath = icon_laurel_wreath.laurelWreath;
+
   /// Upstream icon name: layer.
   static const CoolIconData layer = icon_layer.layer;
 
@@ -5292,6 +5850,13 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: layout-bento.
   static const CoolIconData layoutBento = icon_layout_bento.layoutBento;
+
+  /// Upstream icon name: layout-board.
+  static const CoolIconData layoutBoard = icon_layout_board.layoutBoard;
+
+  /// Upstream icon name: layout-board-split.
+  static const CoolIconData layoutBoardSplit =
+      icon_layout_board_split.layoutBoardSplit;
 
   /// Upstream icon name: layout-template.
   static const CoolIconData layoutTemplate =
@@ -5434,6 +5999,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: list-checklist.
   static const CoolIconData listChecklist = icon_list_checklist.listChecklist;
 
+  /// Upstream icon name: list-close.
+  static const CoolIconData listClose = icon_list_close.listClose;
+
   /// Upstream icon name: list-collapse.
   static const CoolIconData listCollapse = icon_list_collapse.listCollapse;
 
@@ -5553,6 +6121,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: loop.
   static const CoolIconData loop = icon_loop.loop;
 
+  /// Upstream icon name: lotus.
+  static const CoolIconData lotus = icon_lotus.lotus;
+
   /// Upstream icon name: luggage.
   static const CoolIconData luggage = icon_luggage.luggage;
 
@@ -5585,6 +6156,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: mail-dot.
   static const CoolIconData mailDot = icon_mail_dot.mailDot;
+
+  /// Upstream icon name: mail-dots.
+  static const CoolIconData mailDots = icon_mail_dots.mailDots;
 
   /// Upstream icon name: mail-edit-corner.
   static const CoolIconData mailEditCorner =
@@ -5646,6 +6220,10 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: map.
   static const CoolIconData map = icon_map.map;
+
+  /// Upstream icon name: map-map-pin-corner.
+  static const CoolIconData mapMapPinCorner =
+      icon_map_map_pin_corner.mapMapPinCorner;
 
   /// Upstream icon name: map-pin.
   static const CoolIconData mapPin = icon_map_pin.mapPin;
@@ -5828,11 +6406,22 @@ abstract final class CoolIcons {
   /// Upstream icon name: minus.
   static const CoolIconData minus = icon_minus.minus;
 
+  /// Upstream icon name: minus-small.
+  static const CoolIconData minusSmall = icon_minus_small.minusSmall;
+
   /// Upstream icon name: mobile.
   static const CoolIconData mobile = icon_mobile.mobile;
 
   /// Upstream icon name: mobile-button.
   static const CoolIconData mobileButton = icon_mobile_button.mobileButton;
+
+  /// Upstream icon name: mobile-chat-corner.
+  static const CoolIconData mobileChatCorner =
+      icon_mobile_chat_corner.mobileChatCorner;
+
+  /// Upstream icon name: mobile-chat-corner-top-right.
+  static const CoolIconData mobileChatCornerTopRight =
+      icon_mobile_chat_corner_top_right.mobileChatCornerTopRight;
 
   /// Upstream icon name: mobile-download-corner.
   static const CoolIconData mobileDownloadCorner =
@@ -5912,6 +6501,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: motorbike.
   static const CoolIconData motorbike = icon_motorbike.motorbike;
 
+  /// Upstream icon name: motorhome.
+  static const CoolIconData motorhome = icon_motorhome.motorhome;
+
   /// Upstream icon name: mountain.
   static const CoolIconData mountain = icon_mountain.mountain;
 
@@ -5966,6 +6558,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: network.
   static const CoolIconData network = icon_network.network;
+
+  /// Upstream icon name: network-hub.
+  static const CoolIconData networkHub = icon_network_hub.networkHub;
 
   /// Upstream icon name: network-off.
   static const CoolIconData networkOff = icon_network_off.networkOff;
@@ -6292,6 +6887,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: paragraph.
   static const CoolIconData paragraph = icon_paragraph.paragraph;
 
+  /// Upstream icon name: parallel.
+  static const CoolIconData parallel = icon_parallel.parallel;
+
   /// Upstream icon name: parallelogram.
   static const CoolIconData parallelogram = icon_parallelogram.parallelogram;
 
@@ -6432,6 +7030,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: pinterest.
   static const CoolIconData pinterest = icon_pinterest.pinterest;
 
+  /// Upstream icon name: pinwheel.
+  static const CoolIconData pinwheel = icon_pinwheel.pinwheel;
+
   /// Upstream icon name: pipe-droplet.
   static const CoolIconData pipeDroplet = icon_pipe_droplet.pipeDroplet;
 
@@ -6467,6 +7068,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: play-pause.
   static const CoolIconData playPause = icon_play_pause.playPause;
 
+  /// Upstream icon name: playground.
+  static const CoolIconData playground = icon_playground.playground;
+
   /// Upstream icon name: playing-cards.
   static const CoolIconData playingCards = icon_playing_cards.playingCards;
 
@@ -6490,6 +7094,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: plus-minus.
   static const CoolIconData plusMinus = icon_plus_minus.plusMinus;
+
+  /// Upstream icon name: plus-small.
+  static const CoolIconData plusSmall = icon_plus_small.plusSmall;
 
   /// Upstream icon name: podcast.
   static const CoolIconData podcast = icon_podcast.podcast;
@@ -6530,6 +7137,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: prompt.
   static const CoolIconData prompt = icon_prompt.prompt;
+
+  /// Upstream icon name: propeller.
+  static const CoolIconData propeller = icon_propeller.propeller;
 
   /// Upstream icon name: puzzle.
   static const CoolIconData puzzle = icon_puzzle.puzzle;
@@ -6666,6 +7276,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: rewind.
   static const CoolIconData rewind = icon_rewind.rewind;
 
+  /// Upstream icon name: river.
+  static const CoolIconData river = icon_river.river;
+
   /// Upstream icon name: road.
   static const CoolIconData road = icon_road.road;
 
@@ -6680,6 +7293,12 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: rocking-horse.
   static const CoolIconData rockingHorse = icon_rocking_horse.rockingHorse;
+
+  /// Upstream icon name: rollback.
+  static const CoolIconData rollback = icon_rollback.rollback;
+
+  /// Upstream icon name: rollout.
+  static const CoolIconData rollout = icon_rollout.rollout;
 
   /// Upstream icon name: rotate-left.
   static const CoolIconData rotateLeft = icon_rotate_left.rotateLeft;
@@ -6699,6 +7318,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: row-plus.
   static const CoolIconData rowPlus = icon_row_plus.rowPlus;
 
+  /// Upstream icon name: rowing.
+  static const CoolIconData rowing = icon_rowing.rowing;
+
   /// Upstream icon name: rows.
   static const CoolIconData rows = icon_rows.rows;
 
@@ -6708,6 +7330,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: ruler.
   static const CoolIconData ruler = icon_ruler.ruler;
 
+  /// Upstream icon name: ruler-measure.
+  static const CoolIconData rulerMeasure = icon_ruler_measure.rulerMeasure;
+
   /// Upstream icon name: running.
   static const CoolIconData running = icon_running.running;
 
@@ -6716,6 +7341,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: satellite-dish.
   static const CoolIconData satelliteDish = icon_satellite_dish.satelliteDish;
+
+  /// Upstream icon name: sauna.
+  static const CoolIconData sauna = icon_sauna.sauna;
 
   /// Upstream icon name: save.
   static const CoolIconData save = icon_save.save;
@@ -6860,6 +7488,9 @@ abstract final class CoolIcons {
   static const CoolIconData settingsSparkle =
       icon_settings_sparkle.settingsSparkle;
 
+  /// Upstream icon name: shadow.
+  static const CoolIconData shadow = icon_shadow.shadow;
+
   /// Upstream icon name: shapes.
   static const CoolIconData shapes = icon_shapes.shapes;
 
@@ -6947,6 +7578,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: shrink.
   static const CoolIconData shrink = icon_shrink.shrink;
 
+  /// Upstream icon name: shrink-alt.
+  static const CoolIconData shrinkAlt = icon_shrink_alt.shrinkAlt;
+
   /// Upstream icon name: shuffle.
   static const CoolIconData shuffle = icon_shuffle.shuffle;
 
@@ -6976,6 +7610,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: siren.
   static const CoolIconData siren = icon_siren.siren;
+
+  /// Upstream icon name: skiing.
+  static const CoolIconData skiing = icon_skiing.skiing;
 
   /// Upstream icon name: skip-back.
   static const CoolIconData skipBack = icon_skip_back.skipBack;
@@ -7053,6 +7690,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: solar-panel.
   static const CoolIconData solarPanel = icon_solar_panel.solarPanel;
 
+  /// Upstream icon name: solar-panel-sun.
+  static const CoolIconData solarPanelSun = icon_solar_panel_sun.solarPanelSun;
+
   /// Upstream icon name: sort-a-z.
   static const CoolIconData sortAZ = icon_sort_a_z.sortAZ;
 
@@ -7095,6 +7735,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: spinner-rays.
   static const CoolIconData spinnerRays = icon_spinner_rays.spinnerRays;
+
+  /// Upstream icon name: spinner-track.
+  static const CoolIconData spinnerTrack = icon_spinner_track.spinnerTrack;
 
   /// Upstream icon name: spirit-level.
   static const CoolIconData spiritLevel = icon_spirit_level.spiritLevel;
@@ -7245,6 +7888,15 @@ abstract final class CoolIcons {
   static const CoolIconData squareDashedSquareTopRight =
       icon_square_dashed_square_top_right.squareDashedSquareTopRight;
 
+  /// Upstream icon name: square-dashed-square-top-right-arrow-up-right.
+  static const CoolIconData squareDashedSquareTopRightArrowUpRight =
+      icon_square_dashed_square_top_right_arrow_up_right
+          .squareDashedSquareTopRightArrowUpRight;
+
+  /// Upstream icon name: square-dashed-terminal.
+  static const CoolIconData squareDashedTerminal =
+      icon_square_dashed_terminal.squareDashedTerminal;
+
   /// Upstream icon name: square-dot.
   static const CoolIconData squareDot = icon_square_dot.squareDot;
 
@@ -7253,6 +7905,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: square-expand.
   static const CoolIconData squareExpand = icon_square_expand.squareExpand;
+
+  /// Upstream icon name: square-hash.
+  static const CoolIconData squareHash = icon_square_hash.squareHash;
 
   /// Upstream icon name: square-help.
   static const CoolIconData squareHelp = icon_square_help.squareHelp;
@@ -7277,6 +7932,9 @@ abstract final class CoolIcons {
   static const CoolIconData squareMoreVertical =
       icon_square_more_vertical.squareMoreVertical;
 
+  /// Upstream icon name: square-number-0.
+  static const CoolIconData squareNumber0 = icon_square_number_0.squareNumber0;
+
   /// Upstream icon name: square-parking.
   static const CoolIconData squareParking = icon_square_parking.squareParking;
 
@@ -7289,11 +7947,17 @@ abstract final class CoolIcons {
   /// Upstream icon name: square-sparkle.
   static const CoolIconData squareSparkle = icon_square_sparkle.squareSparkle;
 
+  /// Upstream icon name: square-text.
+  static const CoolIconData squareText = icon_square_text.squareText;
+
   /// Upstream icon name: square-user.
   static const CoolIconData squareUser = icon_square_user.squareUser;
 
   /// Upstream icon name: square-warning.
   static const CoolIconData squareWarning = icon_square_warning.squareWarning;
+
+  /// Upstream icon name: squares-plus.
+  static const CoolIconData squaresPlus = icon_squares_plus.squaresPlus;
 
   /// Upstream icon name: squares-sparkle.
   static const CoolIconData squaresSparkle =
@@ -7376,6 +8040,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: superscript.
   static const CoolIconData superscript = icon_superscript.superscript;
+
+  /// Upstream icon name: surfing.
+  static const CoolIconData surfing = icon_surfing.surfing;
 
   /// Upstream icon name: suspension-railway.
   static const CoolIconData suspensionRailway =
@@ -7499,6 +8166,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: tent.
   static const CoolIconData tent = icon_tent.tent;
+
+  /// Upstream icon name: tent-tree.
+  static const CoolIconData tentTree = icon_tent_tree.tentTree;
 
   /// Upstream icon name: terminal.
   static const CoolIconData terminal = icon_terminal.terminal;
@@ -7643,6 +8313,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: touchpad.
   static const CoolIconData touchpad = icon_touchpad.touchpad;
 
+  /// Upstream icon name: towel.
+  static const CoolIconData towel = icon_towel.towel;
+
   /// Upstream icon name: town-hall.
   static const CoolIconData townHall = icon_town_hall.townHall;
 
@@ -7701,6 +8374,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: tree-pine.
   static const CoolIconData treePine = icon_tree_pine.treePine;
+
+  /// Upstream icon name: trees.
+  static const CoolIconData trees = icon_trees.trees;
 
   /// Upstream icon name: trending-down.
   static const CoolIconData trendingDown = icon_trending_down.trendingDown;
@@ -7832,6 +8508,10 @@ abstract final class CoolIcons {
   static const CoolIconData userInfoCorner =
       icon_user_info_corner.userInfoCorner;
 
+  /// Upstream icon name: user-link-corner.
+  static const CoolIconData userLinkCorner =
+      icon_user_link_corner.userLinkCorner;
+
   /// Upstream icon name: user-list.
   static const CoolIconData userList = icon_user_list.userList;
 
@@ -7842,6 +8522,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: user-minus-corner.
   static const CoolIconData userMinusCorner =
       icon_user_minus_corner.userMinusCorner;
+
+  /// Upstream icon name: user-off.
+  static const CoolIconData userOff = icon_user_off.userOff;
 
   /// Upstream icon name: user-pause-corner.
   static const CoolIconData userPauseCorner =
@@ -7904,6 +8587,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: valve.
   static const CoolIconData valve = icon_valve.valve;
 
+  /// Upstream icon name: van.
+  static const CoolIconData van = icon_van.van;
+
   /// Upstream icon name: variable.
   static const CoolIconData variable = icon_variable.variable;
 
@@ -7964,6 +8650,9 @@ abstract final class CoolIcons {
   /// Upstream icon name: vr-headset.
   static const CoolIconData vrHeadset = icon_vr_headset.vrHeadset;
 
+  /// Upstream icon name: walking.
+  static const CoolIconData walking = icon_walking.walking;
+
   /// Upstream icon name: wallbox.
   static const CoolIconData wallbox = icon_wallbox.wallbox;
 
@@ -7980,6 +8669,9 @@ abstract final class CoolIcons {
   static const CoolIconData washingMachine =
       icon_washing_machine.washingMachine;
 
+  /// Upstream icon name: waste-water.
+  static const CoolIconData wasteWater = icon_waste_water.wasteWater;
+
   /// Upstream icon name: watch.
   static const CoolIconData watch = icon_watch.watch;
 
@@ -7988,6 +8680,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: wave-sine.
   static const CoolIconData waveSine = icon_wave_sine.waveSine;
+
+  /// Upstream icon name: wave-sine-line.
+  static const CoolIconData waveSineLine = icon_wave_sine_line.waveSineLine;
 
   /// Upstream icon name: waveform.
   static const CoolIconData waveform = icon_waveform.waveform;
@@ -8043,6 +8738,9 @@ abstract final class CoolIcons {
 
   /// Upstream icon name: whatsapp.
   static const CoolIconData whatsapp = icon_whatsapp.whatsapp;
+
+  /// Upstream icon name: wheat.
+  static const CoolIconData wheat = icon_wheat.wheat;
 
   /// Upstream icon name: wheelchair.
   static const CoolIconData wheelchair = icon_wheelchair.wheelchair;
@@ -8269,6 +8967,14 @@ abstract final class CoolIcons {
     "accessibility-alt": accessibilityAlt,
     "activity": activity,
     "agent": agent,
+    "agent-check-corner": agentCheckCorner,
+    "agent-clock-corner": agentClockCorner,
+    "agent-close-corner": agentCloseCorner,
+    "agent-pause-corner": agentPauseCorner,
+    "agent-plus-corner": agentPlusCorner,
+    "agent-sync-corner": agentSyncCorner,
+    "agent-warning-corner": agentWarningCorner,
+    "agents": agents,
     "air-conditioner": airConditioner,
     "air-conditioner-off": airConditionerOff,
     "air-conditioner-off-centered": airConditionerOffCentered,
@@ -8300,6 +9006,8 @@ abstract final class CoolIcons {
     "arrow-big-down": arrowBigDown,
     "arrow-big-left": arrowBigLeft,
     "arrow-big-right": arrowBigRight,
+    "arrow-big-turn-up-left": arrowBigTurnUpLeft,
+    "arrow-big-turn-up-right": arrowBigTurnUpRight,
     "arrow-big-up": arrowBigUp,
     "arrow-down": arrowDown,
     "arrow-down-from-line": arrowDownFromLine,
@@ -8326,6 +9034,7 @@ abstract final class CoolIcons {
     "arrow-right-large": arrowRightLarge,
     "arrow-right-small": arrowRightSmall,
     "arrow-right-to-line": arrowRightToLine,
+    "arrow-scatter": arrowScatter,
     "arrow-turn-down-left": arrowTurnDownLeft,
     "arrow-turn-down-right": arrowTurnDownRight,
     "arrow-turn-left-down": arrowTurnLeftDown,
@@ -8390,6 +9099,8 @@ abstract final class CoolIcons {
     "bell-off": bellOff,
     "bell-ring": bellRing,
     "bike": bike,
+    "bike-mountain": bikeMountain,
+    "bike-rider": bikeRider,
     "billboard": billboard,
     "binoculars": binoculars,
     "biogas-plant": biogasPlant,
@@ -8397,6 +9108,7 @@ abstract final class CoolIcons {
     "bird": bird,
     "blinds": blinds,
     "blockquote": blockquote,
+    "blockquote-alt": blockquoteAlt,
     "blocks": blocks,
     "bluesky": bluesky,
     "bluetooth": bluetooth,
@@ -8438,9 +9150,12 @@ abstract final class CoolIcons {
     "building-2": building2,
     "building-3": building3,
     "building-4": building4,
+    "building-5": building5,
     "building-apartment": buildingApartment,
+    "building-arch": buildingArch,
     "building-dome": buildingDome,
     "building-office": buildingOffice,
+    "building-tree": buildingTree,
     "bulb": bulb,
     "bulb-sparkle": bulbSparkle,
     "bulb-wifi": bulbWifi,
@@ -8448,6 +9163,8 @@ abstract final class CoolIcons {
     "bus": bus,
     "bus-side": busSide,
     "butterfly": butterfly,
+    "cabin": cabin,
+    "cabin-alt": cabinAlt,
     "cable": cable,
     "cable-car": cableCar,
     "cable-car-alt": cableCarAlt,
@@ -8462,6 +9179,7 @@ abstract final class CoolIcons {
     "calendar-close-corner": calendarCloseCorner,
     "calendar-days": calendarDays,
     "calendar-dot": calendarDot,
+    "calendar-dot-corner": calendarDotCorner,
     "calendar-edit": calendarEdit,
     "calendar-edit-corner": calendarEditCorner,
     "calendar-event": calendarEvent,
@@ -8491,8 +9209,10 @@ abstract final class CoolIcons {
     "car": car,
     "car-electric": carElectric,
     "car-electric-side": carElectricSide,
+    "car-roof-tent": carRoofTent,
     "car-side": carSide,
     "caravan": caravan,
+    "cards": cards,
     "caret-down": caretDown,
     "caret-left": caretLeft,
     "caret-right": caretRight,
@@ -8595,9 +9315,12 @@ abstract final class CoolIcons {
     "chat-text": chatText,
     "chat-warning": chatWarning,
     "chat-warning-corner": chatWarningCorner,
+    "chat-zap": chatZap,
+    "chat-zap-corner": chatZapCorner,
     "check": check,
     "check-all": checkAll,
     "check-large": checkLarge,
+    "check-small": checkSmall,
     "checkbox": checkbox,
     "checkbox-checked": checkboxChecked,
     "checkbox-partial": checkboxPartial,
@@ -8666,6 +9389,7 @@ abstract final class CoolIcons {
     "circle-dashed-play-three-quarter": circleDashedPlayThreeQuarter,
     "circle-dashed-plus": circleDashedPlus,
     "circle-dot": circleDot,
+    "circle-dotted": circleDotted,
     "circle-droplet": circleDroplet,
     "circle-help": circleHelp,
     "circle-info": circleInfo,
@@ -8673,12 +9397,16 @@ abstract final class CoolIcons {
     "circle-minus": circleMinus,
     "circle-more-horizontal": circleMoreHorizontal,
     "circle-more-vertical": circleMoreVertical,
+    "circle-parking": circleParking,
     "circle-pause": circlePause,
     "circle-play": circlePlay,
     "circle-plus": circlePlus,
     "circle-progress-half": circleProgressHalf,
     "circle-progress-quarter": circleProgressQuarter,
     "circle-progress-three-quarter": circleProgressThreeQuarter,
+    "circle-reload": circleReload,
+    "circle-skip-back": circleSkipBack,
+    "circle-skip-forward": circleSkipForward,
     "circle-slash": circleSlash,
     "circle-small": circleSmall,
     "circle-sparkle": circleSparkle,
@@ -8689,6 +9417,7 @@ abstract final class CoolIcons {
     "circus-tent": circusTent,
     "city": city,
     "clapperboard": clapperboard,
+    "climbing": climbing,
     "clipboard": clipboard,
     "clipboard-check": clipboardCheck,
     "clipboard-check-corner": clipboardCheckCorner,
@@ -8761,6 +9490,7 @@ abstract final class CoolIcons {
     "coach": coach,
     "coach-front": coachFront,
     "code": code,
+    "code-alt": codeAlt,
     "code-block": codeBlock,
     "code-sparkle": codeSparkle,
     "coffee": coffee,
@@ -8768,14 +9498,24 @@ abstract final class CoolIcons {
     "cog-railway": cogRailway,
     "coin-jar": coinJar,
     "coins": coins,
+    "coins-stack": coinsStack,
     "column-minus": columnMinus,
     "column-plus": columnPlus,
     "columns": columns,
     "combobox": combobox,
     "command": command,
     "compass": compass,
+    "compass-down": compassDown,
+    "compass-down-left": compassDownLeft,
+    "compass-down-right": compassDownRight,
+    "compass-left": compassLeft,
+    "compass-right": compassRight,
+    "compass-up": compassUp,
+    "compass-up-left": compassUpLeft,
+    "compass-up-right": compassUpRight,
     "component": component,
     "component-instance": componentInstance,
+    "concierge-bell": conciergeBell,
     "contacts": contacts,
     "container": container,
     "contrast": contrast,
@@ -8831,6 +9571,7 @@ abstract final class CoolIcons {
     "currency-yen": currencyYen,
     "cursor": cursor,
     "cursor-click": cursorClick,
+    "cursor-click-alt": cursorClickAlt,
     "cursor-not-allowed": cursorNotAllowed,
     "cursor-sparkle": cursorSparkle,
     "cursor-square": cursorSquare,
@@ -8882,6 +9623,7 @@ abstract final class CoolIcons {
     "dog": dog,
     "door": door,
     "doorbell": doorbell,
+    "dot": dot,
     "download": download,
     "drag-horizontal": dragHorizontal,
     "drag-vertical": dragVertical,
@@ -8916,10 +9658,12 @@ abstract final class CoolIcons {
     "excavator": excavator,
     "exit": exit,
     "expand": expand,
+    "expand-alt": expandAlt,
     "export": exportIcon,
     "external-link": externalLink,
     "external-link-alt": externalLinkAlt,
     "eye": eye,
+    "eye-closed": eyeClosed,
     "eye-off": eyeOff,
     "eyedropper": eyedropper,
     "face-angry": faceAngry,
@@ -8928,6 +9672,7 @@ abstract final class CoolIcons {
     "face-neutral": faceNeutral,
     "face-sad": faceSad,
     "face-smile": faceSmile,
+    "face-smile-beam": faceSmileBeam,
     "face-smile-minus-corner": faceSmileMinusCorner,
     "face-smile-plus-corner": faceSmilePlusCorner,
     "face-surprised": faceSurprised,
@@ -8944,47 +9689,93 @@ abstract final class CoolIcons {
     "figma": figma,
     "file": file,
     "file-archive": fileArchive,
+    "file-braces": fileBraces,
+    "file-c": fileC,
+    "file-chart": fileChart,
     "file-check": fileCheck,
     "file-check-corner": fileCheckCorner,
     "file-clock-corner": fileClockCorner,
     "file-close": fileClose,
     "file-close-corner": fileCloseCorner,
     "file-code": fileCode,
+    "file-cpp": fileCpp,
+    "file-cs": fileCs,
+    "file-css": fileCss,
+    "file-csv": fileCsv,
+    "file-currency-euro": fileCurrencyEuro,
+    "file-doc": fileDoc,
     "file-download": fileDownload,
     "file-download-corner": fileDownloadCorner,
     "file-edit": fileEdit,
     "file-edit-corner": fileEditCorner,
+    "file-env": fileEnv,
+    "file-gif": fileGif,
+    "file-go": fileGo,
     "file-help": fileHelp,
     "file-help-corner": fileHelpCorner,
+    "file-html": fileHtml,
+    "file-image": fileImage,
+    "file-jpg": fileJpg,
+    "file-js": fileJs,
+    "file-jsx": fileJsx,
     "file-lock-corner": fileLockCorner,
+    "file-md": fileMd,
+    "file-mdx": fileMdx,
     "file-minus": fileMinus,
     "file-minus-corner": fileMinusCorner,
+    "file-mov": fileMov,
+    "file-mp3": fileMp3,
+    "file-mp4": fileMp4,
+    "file-music-note": fileMusicNote,
     "file-off": fileOff,
     "file-pause-corner": filePauseCorner,
+    "file-pdf": filePdf,
     "file-percent": filePercent,
     "file-percent-corner": filePercentCorner,
     "file-phone-corner": filePhoneCorner,
+    "file-php": filePhp,
     "file-pin-corner": filePinCorner,
+    "file-play": filePlay,
     "file-plus": filePlus,
     "file-plus-corner": filePlusCorner,
+    "file-png": filePng,
+    "file-ppt": filePpt,
+    "file-presentation": filePresentation,
+    "file-py": filePy,
+    "file-rb": fileRb,
+    "file-rs": fileRs,
     "file-search": fileSearch,
     "file-search-corner": fileSearchCorner,
     "file-settings-corner": fileSettingsCorner,
+    "file-sh": fileSh,
     "file-share-corner": fileShareCorner,
     "file-shield": fileShield,
     "file-shield-corner": fileShieldCorner,
     "file-signature": fileSignature,
     "file-sparkle-corner": fileSparkleCorner,
     "file-spreadsheet": fileSpreadsheet,
+    "file-sql": fileSql,
     "file-star-corner": fileStarCorner,
+    "file-svg": fileSvg,
     "file-sync-corner": fileSyncCorner,
     "file-text": fileText,
+    "file-ts": fileTs,
+    "file-tsx": fileTsx,
+    "file-txt": fileTxt,
     "file-type": fileType,
     "file-upload": fileUpload,
     "file-upload-corner": fileUploadCorner,
+    "file-vector": fileVector,
+    "file-vue": fileVue,
     "file-warning": fileWarning,
     "file-warning-corner": fileWarningCorner,
+    "file-wav": fileWav,
+    "file-waveform": fileWaveform,
+    "file-xls": fileXls,
+    "file-xml": fileXml,
+    "file-yml": fileYml,
     "file-zap-corner": fileZapCorner,
+    "file-zip": fileZip,
     "files": files,
     "film": film,
     "filter": filter,
@@ -8998,6 +9789,7 @@ abstract final class CoolIcons {
     "first-aid": firstAid,
     "fish": fish,
     "flag": flag,
+    "flag-check": flagCheck,
     "flag-checkered": flagCheckered,
     "flag-triangle": flagTriangle,
     "flame": flame,
@@ -9026,12 +9818,15 @@ abstract final class CoolIcons {
     "folder-edit-corner": folderEditCorner,
     "folder-help": folderHelp,
     "folder-help-corner": folderHelpCorner,
+    "folder-image": folderImage,
     "folder-lock-corner": folderLockCorner,
     "folder-minus": folderMinus,
     "folder-minus-corner": folderMinusCorner,
+    "folder-music-note": folderMusicNote,
     "folder-open": folderOpen,
     "folder-pause-corner": folderPauseCorner,
     "folder-pin-corner": folderPinCorner,
+    "folder-play": folderPlay,
     "folder-plus": folderPlus,
     "folder-plus-corner": folderPlusCorner,
     "folder-search": folderSearch,
@@ -9066,12 +9861,16 @@ abstract final class CoolIcons {
     "gamepad": gamepad,
     "gas-cylinder": gasCylinder,
     "gauge": gauge,
+    "gauge-high": gaugeHigh,
+    "gauge-low": gaugeLow,
+    "gauge-medium": gaugeMedium,
     "gavel": gavel,
     "gem": gem,
     "generator": generator,
     "ghost": ghost,
     "gif": gif,
     "gift": gift,
+    "gift-card": giftCard,
     "git-branch": gitBranch,
     "git-cherry-pick": gitCherryPick,
     "git-commit": gitCommit,
@@ -9089,16 +9888,21 @@ abstract final class CoolIcons {
     "gitlab": gitlab,
     "glass-water": glassWater,
     "globe": globe,
+    "globe-check-corner": globeCheckCorner,
+    "globe-close-corner": globeCloseCorner,
     "globe-dots": globeDots,
     "globe-lock-corner": globeLockCorner,
     "globe-off": globeOff,
     "globe-search-corner": globeSearchCorner,
+    "globe-stand": globeStand,
     "golf": golf,
     "google": google,
     "graduation-cap": graduationCap,
     "graphics-card": graphicsCard,
+    "grass": grass,
     "grid": grid,
     "grid-alt": gridAlt,
+    "grill": grill,
     "group": group,
     "hammer": hammer,
     "hand": hand,
@@ -9108,6 +9912,7 @@ abstract final class CoolIcons {
     "hand-helping": handHelping,
     "hand-key": handKey,
     "hand-pointer": handPointer,
+    "hand-pointer-click": handPointerClick,
     "hand-wave": handWave,
     "handbag": handbag,
     "handshake": handshake,
@@ -9149,9 +9954,11 @@ abstract final class CoolIcons {
     "hexagon-plus": hexagonPlus,
     "hexagon-warning": hexagonWarning,
     "highlighter": highlighter,
+    "hiking": hiking,
     "history": history,
     "horse": horse,
     "hospital": hospital,
+    "hot-tub": hotTub,
     "hotel": hotel,
     "hourglass": hourglass,
     "house": house,
@@ -9165,6 +9972,7 @@ abstract final class CoolIcons {
     "house-arrow-up-right": houseArrowUpRight,
     "house-check": houseCheck,
     "house-check-corner": houseCheckCorner,
+    "house-circle": houseCircle,
     "house-close": houseClose,
     "house-close-corner": houseCloseCorner,
     "house-connection": houseConnection,
@@ -9193,6 +10001,7 @@ abstract final class CoolIcons {
     "house-shield-corner": houseShieldCorner,
     "house-solar-panel": houseSolarPanel,
     "house-solar-panel-corner": houseSolarPanelCorner,
+    "house-square": houseSquare,
     "house-star-corner": houseStarCorner,
     "house-sun": houseSun,
     "house-sun-corner": houseSunCorner,
@@ -9237,6 +10046,9 @@ abstract final class CoolIcons {
     "images": images,
     "import": importIcon,
     "inbox": inbox,
+    "inbox-download": inboxDownload,
+    "inbox-upload": inboxUpload,
+    "inboxes": inboxes,
     "incognito": incognito,
     "indent": indent,
     "infinity": infinity,
@@ -9251,20 +10063,30 @@ abstract final class CoolIcons {
     "kanban": kanban,
     "kettle": kettle,
     "key": key,
+    "key-check-corner": keyCheckCorner,
+    "key-clock-corner": keyClockCorner,
+    "key-close-corner": keyCloseCorner,
+    "key-off": keyOff,
+    "key-plus-corner": keyPlusCorner,
     "key-sync-corner": keySyncCorner,
     "keyboard": keyboard,
     "keyframes": keyframes,
+    "keyframes-alt": keyframesAlt,
     "kite": kite,
     "label": label,
     "ladder": ladder,
+    "lake": lake,
     "lamp": lamp,
     "laptop": laptop,
     "laptop-user": laptopUser,
     "lasso": lasso,
     "latency": latency,
+    "laurel-wreath": laurelWreath,
     "layer": layer,
     "layers": layers,
     "layout-bento": layoutBento,
+    "layout-board": layoutBoard,
+    "layout-board-split": layoutBoardSplit,
     "layout-template": layoutTemplate,
     "leaf": leaf,
     "leaf-alt": leafAlt,
@@ -9311,6 +10133,7 @@ abstract final class CoolIcons {
     "linux": linux,
     "list-check": listCheck,
     "list-checklist": listChecklist,
+    "list-close": listClose,
     "list-collapse": listCollapse,
     "list-filter": listFilter,
     "list-filter-plus": listFilterPlus,
@@ -9348,6 +10171,7 @@ abstract final class CoolIcons {
     "log-out": logOut,
     "logs": logs,
     "loop": loop,
+    "lotus": lotus,
     "luggage": luggage,
     "luggage-conveyor": luggageConveyor,
     "magic-wand": magicWand,
@@ -9358,6 +10182,7 @@ abstract final class CoolIcons {
     "mail-close": mailClose,
     "mail-close-corner": mailCloseCorner,
     "mail-dot": mailDot,
+    "mail-dots": mailDots,
     "mail-edit-corner": mailEditCorner,
     "mail-help": mailHelp,
     "mail-help-corner": mailHelpCorner,
@@ -9376,6 +10201,7 @@ abstract final class CoolIcons {
     "mailbox": mailbox,
     "mails": mails,
     "map": map,
+    "map-map-pin-corner": mapMapPinCorner,
     "map-pin": mapPin,
     "map-pin-check": mapPinCheck,
     "map-pin-check-corner": mapPinCheckCorner,
@@ -9431,8 +10257,11 @@ abstract final class CoolIcons {
     "microscope": microscope,
     "microwave": microwave,
     "minus": minus,
+    "minus-small": minusSmall,
     "mobile": mobile,
     "mobile-button": mobileButton,
+    "mobile-chat-corner": mobileChatCorner,
+    "mobile-chat-corner-top-right": mobileChatCornerTopRight,
     "mobile-download-corner": mobileDownloadCorner,
     "mobile-foldable": mobileFoldable,
     "mobile-upload-corner": mobileUploadCorner,
@@ -9457,6 +10286,7 @@ abstract final class CoolIcons {
     "mosque": mosque,
     "motion-sensor": motionSensor,
     "motorbike": motorbike,
+    "motorhome": motorhome,
     "mountain": mountain,
     "mouse": mouse,
     "move": move,
@@ -9474,6 +10304,7 @@ abstract final class CoolIcons {
     "navigation": navigation,
     "navigation-alt": navigationAlt,
     "network": network,
+    "network-hub": networkHub,
     "network-off": networkOff,
     "network-ping": networkPing,
     "network-split": networkSplit,
@@ -9570,6 +10401,7 @@ abstract final class CoolIcons {
     "paperclip-horizontal": paperclipHorizontal,
     "parachute": parachute,
     "paragraph": paragraph,
+    "parallel": parallel,
     "parallelogram": parallelogram,
     "parasol": parasol,
     "parrot": parrot,
@@ -9615,6 +10447,7 @@ abstract final class CoolIcons {
     "pin": pin,
     "pin-off": pinOff,
     "pinterest": pinterest,
+    "pinwheel": pinwheel,
     "pipe-droplet": pipeDroplet,
     "pizza": pizza,
     "plane": plane,
@@ -9626,6 +10459,7 @@ abstract final class CoolIcons {
     "planet": planet,
     "play": play,
     "play-pause": playPause,
+    "playground": playground,
     "playing-cards": playingCards,
     "playlist": playlist,
     "plug": plug,
@@ -9634,6 +10468,7 @@ abstract final class CoolIcons {
     "plug-zap": plugZap,
     "plus": plus,
     "plus-minus": plusMinus,
+    "plus-small": plusSmall,
     "podcast": podcast,
     "podium": podium,
     "police-car": policeCar,
@@ -9647,6 +10482,7 @@ abstract final class CoolIcons {
     "presentation": presentation,
     "printer": printer,
     "prompt": prompt,
+    "propeller": propeller,
     "puzzle": puzzle,
     "pyramid": pyramid,
     "qr-code": qrCode,
@@ -9691,23 +10527,29 @@ abstract final class CoolIcons {
     "reply": reply,
     "reply-all": replyAll,
     "rewind": rewind,
+    "river": river,
     "road": road,
     "robot": robot,
     "robot-vacuum": robotVacuum,
     "rocket": rocket,
     "rocking-horse": rockingHorse,
+    "rollback": rollback,
+    "rollout": rollout,
     "rotate-left": rotateLeft,
     "rotate-right": rotateRight,
     "route": route,
     "router": router,
     "row-minus": rowMinus,
     "row-plus": rowPlus,
+    "rowing": rowing,
     "rows": rows,
     "rss": rss,
     "ruler": ruler,
+    "ruler-measure": rulerMeasure,
     "running": running,
     "sailboat": sailboat,
     "satellite-dish": satelliteDish,
+    "sauna": sauna,
     "save": save,
     "save-check": saveCheck,
     "scale": scale,
@@ -9751,6 +10593,7 @@ abstract final class CoolIcons {
     "settings": settings,
     "settings-alt": settingsAlt,
     "settings-sparkle": settingsSparkle,
+    "shadow": shadow,
     "shapes": shapes,
     "share": share,
     "share-alt": shareAlt,
@@ -9779,6 +10622,7 @@ abstract final class CoolIcons {
     "shovel": shovel,
     "shower": shower,
     "shrink": shrink,
+    "shrink-alt": shrinkAlt,
     "shuffle": shuffle,
     "signal-high": signalHigh,
     "signal-low": signalLow,
@@ -9789,6 +10633,7 @@ abstract final class CoolIcons {
     "silo": silo,
     "sim-card": simCard,
     "siren": siren,
+    "skiing": skiing,
     "skip-back": skipBack,
     "skip-back-15": skipBack15,
     "skip-forward": skipForward,
@@ -9813,6 +10658,7 @@ abstract final class CoolIcons {
     "socket": socket,
     "sofa": sofa,
     "solar-panel": solarPanel,
+    "solar-panel-sun": solarPanelSun,
     "sort-a-z": sortAZ,
     "sort-ascending": sortAscending,
     "sort-descending": sortDescending,
@@ -9827,6 +10673,7 @@ abstract final class CoolIcons {
     "spell-check": spellCheck,
     "spinner": spinner,
     "spinner-rays": spinnerRays,
+    "spinner-track": spinnerTrack,
     "spirit-level": spiritLevel,
     "split": split,
     "spotify": spotify,
@@ -9867,9 +10714,13 @@ abstract final class CoolIcons {
     "square-dashed-square-bottom-right": squareDashedSquareBottomRight,
     "square-dashed-square-top-left": squareDashedSquareTopLeft,
     "square-dashed-square-top-right": squareDashedSquareTopRight,
+    "square-dashed-square-top-right-arrow-up-right":
+        squareDashedSquareTopRightArrowUpRight,
+    "square-dashed-terminal": squareDashedTerminal,
     "square-dot": squareDot,
     "square-droplet": squareDroplet,
     "square-expand": squareExpand,
+    "square-hash": squareHash,
     "square-help": squareHelp,
     "square-info": squareInfo,
     "square-medium": squareMedium,
@@ -9877,12 +10728,15 @@ abstract final class CoolIcons {
     "square-minus": squareMinus,
     "square-more-horizontal": squareMoreHorizontal,
     "square-more-vertical": squareMoreVertical,
+    "square-number-0": squareNumber0,
     "square-parking": squareParking,
     "square-plus": squarePlus,
     "square-small": squareSmall,
     "square-sparkle": squareSparkle,
+    "square-text": squareText,
     "square-user": squareUser,
     "square-warning": squareWarning,
+    "squares-plus": squaresPlus,
     "squares-sparkle": squaresSparkle,
     "stairs": stairs,
     "stamp": stamp,
@@ -9910,6 +10764,7 @@ abstract final class CoolIcons {
     "sunrise": sunrise,
     "sunset": sunset,
     "superscript": superscript,
+    "surfing": surfing,
     "suspension-railway": suspensionRailway,
     "suspension-railway-front": suspensionRailwayFront,
     "suv": suv,
@@ -9948,6 +10803,7 @@ abstract final class CoolIcons {
     "temple": temple,
     "tennis-ball": tennisBall,
     "tent": tent,
+    "tent-tree": tentTree,
     "terminal": terminal,
     "terminal-sparkle": terminalSparkle,
     "test-tube": testTube,
@@ -9992,6 +10848,7 @@ abstract final class CoolIcons {
     "tooth": tooth,
     "tornado": tornado,
     "touchpad": touchpad,
+    "towel": towel,
     "town-hall": townHall,
     "traffic-cone": trafficCone,
     "traffic-light": trafficLight,
@@ -10011,6 +10868,7 @@ abstract final class CoolIcons {
     "tree": tree,
     "tree-palm": treePalm,
     "tree-pine": treePine,
+    "trees": trees,
     "trending-down": trendingDown,
     "trending-up": trendingUp,
     "triangle": triangle,
@@ -10051,9 +10909,11 @@ abstract final class CoolIcons {
     "user-headset": userHeadset,
     "user-help-corner": userHelpCorner,
     "user-info-corner": userInfoCorner,
+    "user-link-corner": userLinkCorner,
     "user-list": userList,
     "user-lock-corner": userLockCorner,
     "user-minus-corner": userMinusCorner,
+    "user-off": userOff,
     "user-pause-corner": userPauseCorner,
     "user-phone-corner": userPhoneCorner,
     "user-pin-corner": userPinCorner,
@@ -10071,6 +10931,7 @@ abstract final class CoolIcons {
     "utensils": utensils,
     "vacuum-cleaner": vacuumCleaner,
     "valve": valve,
+    "van": van,
     "variable": variable,
     "vault": vault,
     "vector-square": vectorSquare,
@@ -10091,14 +10952,17 @@ abstract final class CoolIcons {
     "volume-plus": volumePlus,
     "volume-text": volumeText,
     "vr-headset": vrHeadset,
+    "walking": walking,
     "wallbox": wallbox,
     "wallet": wallet,
     "warehouse": warehouse,
     "warning": warning,
     "washing-machine": washingMachine,
+    "waste-water": wasteWater,
     "watch": watch,
     "water-heater": waterHeater,
     "wave-sine": waveSine,
+    "wave-sine-line": waveSineLine,
     "waveform": waveform,
     "waveform-sparkle": waveformSparkle,
     "waves": waves,
@@ -10117,6 +10981,7 @@ abstract final class CoolIcons {
     "websocket": websocket,
     "weight": weight,
     "whatsapp": whatsapp,
+    "wheat": wheat,
     "wheelchair": wheelchair,
     "wifi-high": wifiHigh,
     "wifi-low": wifiLow,
@@ -10191,6 +11056,14 @@ abstract final class CoolIcons {
     "accessibility-alt",
     "activity",
     "agent",
+    "agent-check-corner",
+    "agent-clock-corner",
+    "agent-close-corner",
+    "agent-pause-corner",
+    "agent-plus-corner",
+    "agent-sync-corner",
+    "agent-warning-corner",
+    "agents",
     "air-conditioner",
     "air-conditioner-off",
     "air-conditioner-off-centered",
@@ -10222,6 +11095,8 @@ abstract final class CoolIcons {
     "arrow-big-down",
     "arrow-big-left",
     "arrow-big-right",
+    "arrow-big-turn-up-left",
+    "arrow-big-turn-up-right",
     "arrow-big-up",
     "arrow-down",
     "arrow-down-from-line",
@@ -10248,6 +11123,7 @@ abstract final class CoolIcons {
     "arrow-right-large",
     "arrow-right-small",
     "arrow-right-to-line",
+    "arrow-scatter",
     "arrow-turn-down-left",
     "arrow-turn-down-right",
     "arrow-turn-left-down",
@@ -10312,6 +11188,8 @@ abstract final class CoolIcons {
     "bell-off",
     "bell-ring",
     "bike",
+    "bike-mountain",
+    "bike-rider",
     "billboard",
     "binoculars",
     "biogas-plant",
@@ -10319,6 +11197,7 @@ abstract final class CoolIcons {
     "bird",
     "blinds",
     "blockquote",
+    "blockquote-alt",
     "blocks",
     "bluesky",
     "bluetooth",
@@ -10360,9 +11239,12 @@ abstract final class CoolIcons {
     "building-2",
     "building-3",
     "building-4",
+    "building-5",
     "building-apartment",
+    "building-arch",
     "building-dome",
     "building-office",
+    "building-tree",
     "bulb",
     "bulb-sparkle",
     "bulb-wifi",
@@ -10370,6 +11252,8 @@ abstract final class CoolIcons {
     "bus",
     "bus-side",
     "butterfly",
+    "cabin",
+    "cabin-alt",
     "cable",
     "cable-car",
     "cable-car-alt",
@@ -10384,6 +11268,7 @@ abstract final class CoolIcons {
     "calendar-close-corner",
     "calendar-days",
     "calendar-dot",
+    "calendar-dot-corner",
     "calendar-edit",
     "calendar-edit-corner",
     "calendar-event",
@@ -10413,8 +11298,10 @@ abstract final class CoolIcons {
     "car",
     "car-electric",
     "car-electric-side",
+    "car-roof-tent",
     "car-side",
     "caravan",
+    "cards",
     "caret-down",
     "caret-left",
     "caret-right",
@@ -10517,9 +11404,12 @@ abstract final class CoolIcons {
     "chat-text",
     "chat-warning",
     "chat-warning-corner",
+    "chat-zap",
+    "chat-zap-corner",
     "check",
     "check-all",
     "check-large",
+    "check-small",
     "checkbox",
     "checkbox-checked",
     "checkbox-partial",
@@ -10588,6 +11478,7 @@ abstract final class CoolIcons {
     "circle-dashed-play-three-quarter",
     "circle-dashed-plus",
     "circle-dot",
+    "circle-dotted",
     "circle-droplet",
     "circle-help",
     "circle-info",
@@ -10595,12 +11486,16 @@ abstract final class CoolIcons {
     "circle-minus",
     "circle-more-horizontal",
     "circle-more-vertical",
+    "circle-parking",
     "circle-pause",
     "circle-play",
     "circle-plus",
     "circle-progress-half",
     "circle-progress-quarter",
     "circle-progress-three-quarter",
+    "circle-reload",
+    "circle-skip-back",
+    "circle-skip-forward",
     "circle-slash",
     "circle-small",
     "circle-sparkle",
@@ -10611,6 +11506,7 @@ abstract final class CoolIcons {
     "circus-tent",
     "city",
     "clapperboard",
+    "climbing",
     "clipboard",
     "clipboard-check",
     "clipboard-check-corner",
@@ -10683,6 +11579,7 @@ abstract final class CoolIcons {
     "coach",
     "coach-front",
     "code",
+    "code-alt",
     "code-block",
     "code-sparkle",
     "coffee",
@@ -10690,14 +11587,24 @@ abstract final class CoolIcons {
     "cog-railway",
     "coin-jar",
     "coins",
+    "coins-stack",
     "column-minus",
     "column-plus",
     "columns",
     "combobox",
     "command",
     "compass",
+    "compass-down",
+    "compass-down-left",
+    "compass-down-right",
+    "compass-left",
+    "compass-right",
+    "compass-up",
+    "compass-up-left",
+    "compass-up-right",
     "component",
     "component-instance",
+    "concierge-bell",
     "contacts",
     "container",
     "contrast",
@@ -10753,6 +11660,7 @@ abstract final class CoolIcons {
     "currency-yen",
     "cursor",
     "cursor-click",
+    "cursor-click-alt",
     "cursor-not-allowed",
     "cursor-sparkle",
     "cursor-square",
@@ -10804,6 +11712,7 @@ abstract final class CoolIcons {
     "dog",
     "door",
     "doorbell",
+    "dot",
     "download",
     "drag-horizontal",
     "drag-vertical",
@@ -10838,10 +11747,12 @@ abstract final class CoolIcons {
     "excavator",
     "exit",
     "expand",
+    "expand-alt",
     "export",
     "external-link",
     "external-link-alt",
     "eye",
+    "eye-closed",
     "eye-off",
     "eyedropper",
     "face-angry",
@@ -10850,6 +11761,7 @@ abstract final class CoolIcons {
     "face-neutral",
     "face-sad",
     "face-smile",
+    "face-smile-beam",
     "face-smile-minus-corner",
     "face-smile-plus-corner",
     "face-surprised",
@@ -10866,47 +11778,93 @@ abstract final class CoolIcons {
     "figma",
     "file",
     "file-archive",
+    "file-braces",
+    "file-c",
+    "file-chart",
     "file-check",
     "file-check-corner",
     "file-clock-corner",
     "file-close",
     "file-close-corner",
     "file-code",
+    "file-cpp",
+    "file-cs",
+    "file-css",
+    "file-csv",
+    "file-currency-euro",
+    "file-doc",
     "file-download",
     "file-download-corner",
     "file-edit",
     "file-edit-corner",
+    "file-env",
+    "file-gif",
+    "file-go",
     "file-help",
     "file-help-corner",
+    "file-html",
+    "file-image",
+    "file-jpg",
+    "file-js",
+    "file-jsx",
     "file-lock-corner",
+    "file-md",
+    "file-mdx",
     "file-minus",
     "file-minus-corner",
+    "file-mov",
+    "file-mp3",
+    "file-mp4",
+    "file-music-note",
     "file-off",
     "file-pause-corner",
+    "file-pdf",
     "file-percent",
     "file-percent-corner",
     "file-phone-corner",
+    "file-php",
     "file-pin-corner",
+    "file-play",
     "file-plus",
     "file-plus-corner",
+    "file-png",
+    "file-ppt",
+    "file-presentation",
+    "file-py",
+    "file-rb",
+    "file-rs",
     "file-search",
     "file-search-corner",
     "file-settings-corner",
+    "file-sh",
     "file-share-corner",
     "file-shield",
     "file-shield-corner",
     "file-signature",
     "file-sparkle-corner",
     "file-spreadsheet",
+    "file-sql",
     "file-star-corner",
+    "file-svg",
     "file-sync-corner",
     "file-text",
+    "file-ts",
+    "file-tsx",
+    "file-txt",
     "file-type",
     "file-upload",
     "file-upload-corner",
+    "file-vector",
+    "file-vue",
     "file-warning",
     "file-warning-corner",
+    "file-wav",
+    "file-waveform",
+    "file-xls",
+    "file-xml",
+    "file-yml",
     "file-zap-corner",
+    "file-zip",
     "files",
     "film",
     "filter",
@@ -10920,6 +11878,7 @@ abstract final class CoolIcons {
     "first-aid",
     "fish",
     "flag",
+    "flag-check",
     "flag-checkered",
     "flag-triangle",
     "flame",
@@ -10948,12 +11907,15 @@ abstract final class CoolIcons {
     "folder-edit-corner",
     "folder-help",
     "folder-help-corner",
+    "folder-image",
     "folder-lock-corner",
     "folder-minus",
     "folder-minus-corner",
+    "folder-music-note",
     "folder-open",
     "folder-pause-corner",
     "folder-pin-corner",
+    "folder-play",
     "folder-plus",
     "folder-plus-corner",
     "folder-search",
@@ -10988,12 +11950,16 @@ abstract final class CoolIcons {
     "gamepad",
     "gas-cylinder",
     "gauge",
+    "gauge-high",
+    "gauge-low",
+    "gauge-medium",
     "gavel",
     "gem",
     "generator",
     "ghost",
     "gif",
     "gift",
+    "gift-card",
     "git-branch",
     "git-cherry-pick",
     "git-commit",
@@ -11011,16 +11977,21 @@ abstract final class CoolIcons {
     "gitlab",
     "glass-water",
     "globe",
+    "globe-check-corner",
+    "globe-close-corner",
     "globe-dots",
     "globe-lock-corner",
     "globe-off",
     "globe-search-corner",
+    "globe-stand",
     "golf",
     "google",
     "graduation-cap",
     "graphics-card",
+    "grass",
     "grid",
     "grid-alt",
+    "grill",
     "group",
     "hammer",
     "hand",
@@ -11030,6 +12001,7 @@ abstract final class CoolIcons {
     "hand-helping",
     "hand-key",
     "hand-pointer",
+    "hand-pointer-click",
     "hand-wave",
     "handbag",
     "handshake",
@@ -11071,9 +12043,11 @@ abstract final class CoolIcons {
     "hexagon-plus",
     "hexagon-warning",
     "highlighter",
+    "hiking",
     "history",
     "horse",
     "hospital",
+    "hot-tub",
     "hotel",
     "hourglass",
     "house",
@@ -11087,6 +12061,7 @@ abstract final class CoolIcons {
     "house-arrow-up-right",
     "house-check",
     "house-check-corner",
+    "house-circle",
     "house-close",
     "house-close-corner",
     "house-connection",
@@ -11115,6 +12090,7 @@ abstract final class CoolIcons {
     "house-shield-corner",
     "house-solar-panel",
     "house-solar-panel-corner",
+    "house-square",
     "house-star-corner",
     "house-sun",
     "house-sun-corner",
@@ -11159,6 +12135,9 @@ abstract final class CoolIcons {
     "images",
     "import",
     "inbox",
+    "inbox-download",
+    "inbox-upload",
+    "inboxes",
     "incognito",
     "indent",
     "infinity",
@@ -11173,20 +12152,30 @@ abstract final class CoolIcons {
     "kanban",
     "kettle",
     "key",
+    "key-check-corner",
+    "key-clock-corner",
+    "key-close-corner",
+    "key-off",
+    "key-plus-corner",
     "key-sync-corner",
     "keyboard",
     "keyframes",
+    "keyframes-alt",
     "kite",
     "label",
     "ladder",
+    "lake",
     "lamp",
     "laptop",
     "laptop-user",
     "lasso",
     "latency",
+    "laurel-wreath",
     "layer",
     "layers",
     "layout-bento",
+    "layout-board",
+    "layout-board-split",
     "layout-template",
     "leaf",
     "leaf-alt",
@@ -11233,6 +12222,7 @@ abstract final class CoolIcons {
     "linux",
     "list-check",
     "list-checklist",
+    "list-close",
     "list-collapse",
     "list-filter",
     "list-filter-plus",
@@ -11270,6 +12260,7 @@ abstract final class CoolIcons {
     "log-out",
     "logs",
     "loop",
+    "lotus",
     "luggage",
     "luggage-conveyor",
     "magic-wand",
@@ -11280,6 +12271,7 @@ abstract final class CoolIcons {
     "mail-close",
     "mail-close-corner",
     "mail-dot",
+    "mail-dots",
     "mail-edit-corner",
     "mail-help",
     "mail-help-corner",
@@ -11298,6 +12290,7 @@ abstract final class CoolIcons {
     "mailbox",
     "mails",
     "map",
+    "map-map-pin-corner",
     "map-pin",
     "map-pin-check",
     "map-pin-check-corner",
@@ -11353,8 +12346,11 @@ abstract final class CoolIcons {
     "microscope",
     "microwave",
     "minus",
+    "minus-small",
     "mobile",
     "mobile-button",
+    "mobile-chat-corner",
+    "mobile-chat-corner-top-right",
     "mobile-download-corner",
     "mobile-foldable",
     "mobile-upload-corner",
@@ -11379,6 +12375,7 @@ abstract final class CoolIcons {
     "mosque",
     "motion-sensor",
     "motorbike",
+    "motorhome",
     "mountain",
     "mouse",
     "move",
@@ -11396,6 +12393,7 @@ abstract final class CoolIcons {
     "navigation",
     "navigation-alt",
     "network",
+    "network-hub",
     "network-off",
     "network-ping",
     "network-split",
@@ -11492,6 +12490,7 @@ abstract final class CoolIcons {
     "paperclip-horizontal",
     "parachute",
     "paragraph",
+    "parallel",
     "parallelogram",
     "parasol",
     "parrot",
@@ -11537,6 +12536,7 @@ abstract final class CoolIcons {
     "pin",
     "pin-off",
     "pinterest",
+    "pinwheel",
     "pipe-droplet",
     "pizza",
     "plane",
@@ -11548,6 +12548,7 @@ abstract final class CoolIcons {
     "planet",
     "play",
     "play-pause",
+    "playground",
     "playing-cards",
     "playlist",
     "plug",
@@ -11556,6 +12557,7 @@ abstract final class CoolIcons {
     "plug-zap",
     "plus",
     "plus-minus",
+    "plus-small",
     "podcast",
     "podium",
     "police-car",
@@ -11569,6 +12571,7 @@ abstract final class CoolIcons {
     "presentation",
     "printer",
     "prompt",
+    "propeller",
     "puzzle",
     "pyramid",
     "qr-code",
@@ -11613,23 +12616,29 @@ abstract final class CoolIcons {
     "reply",
     "reply-all",
     "rewind",
+    "river",
     "road",
     "robot",
     "robot-vacuum",
     "rocket",
     "rocking-horse",
+    "rollback",
+    "rollout",
     "rotate-left",
     "rotate-right",
     "route",
     "router",
     "row-minus",
     "row-plus",
+    "rowing",
     "rows",
     "rss",
     "ruler",
+    "ruler-measure",
     "running",
     "sailboat",
     "satellite-dish",
+    "sauna",
     "save",
     "save-check",
     "scale",
@@ -11673,6 +12682,7 @@ abstract final class CoolIcons {
     "settings",
     "settings-alt",
     "settings-sparkle",
+    "shadow",
     "shapes",
     "share",
     "share-alt",
@@ -11701,6 +12711,7 @@ abstract final class CoolIcons {
     "shovel",
     "shower",
     "shrink",
+    "shrink-alt",
     "shuffle",
     "signal-high",
     "signal-low",
@@ -11711,6 +12722,7 @@ abstract final class CoolIcons {
     "silo",
     "sim-card",
     "siren",
+    "skiing",
     "skip-back",
     "skip-back-15",
     "skip-forward",
@@ -11735,6 +12747,7 @@ abstract final class CoolIcons {
     "socket",
     "sofa",
     "solar-panel",
+    "solar-panel-sun",
     "sort-a-z",
     "sort-ascending",
     "sort-descending",
@@ -11749,6 +12762,7 @@ abstract final class CoolIcons {
     "spell-check",
     "spinner",
     "spinner-rays",
+    "spinner-track",
     "spirit-level",
     "split",
     "spotify",
@@ -11789,9 +12803,12 @@ abstract final class CoolIcons {
     "square-dashed-square-bottom-right",
     "square-dashed-square-top-left",
     "square-dashed-square-top-right",
+    "square-dashed-square-top-right-arrow-up-right",
+    "square-dashed-terminal",
     "square-dot",
     "square-droplet",
     "square-expand",
+    "square-hash",
     "square-help",
     "square-info",
     "square-medium",
@@ -11799,12 +12816,15 @@ abstract final class CoolIcons {
     "square-minus",
     "square-more-horizontal",
     "square-more-vertical",
+    "square-number-0",
     "square-parking",
     "square-plus",
     "square-small",
     "square-sparkle",
+    "square-text",
     "square-user",
     "square-warning",
+    "squares-plus",
     "squares-sparkle",
     "stairs",
     "stamp",
@@ -11832,6 +12852,7 @@ abstract final class CoolIcons {
     "sunrise",
     "sunset",
     "superscript",
+    "surfing",
     "suspension-railway",
     "suspension-railway-front",
     "suv",
@@ -11870,6 +12891,7 @@ abstract final class CoolIcons {
     "temple",
     "tennis-ball",
     "tent",
+    "tent-tree",
     "terminal",
     "terminal-sparkle",
     "test-tube",
@@ -11914,6 +12936,7 @@ abstract final class CoolIcons {
     "tooth",
     "tornado",
     "touchpad",
+    "towel",
     "town-hall",
     "traffic-cone",
     "traffic-light",
@@ -11933,6 +12956,7 @@ abstract final class CoolIcons {
     "tree",
     "tree-palm",
     "tree-pine",
+    "trees",
     "trending-down",
     "trending-up",
     "triangle",
@@ -11973,9 +12997,11 @@ abstract final class CoolIcons {
     "user-headset",
     "user-help-corner",
     "user-info-corner",
+    "user-link-corner",
     "user-list",
     "user-lock-corner",
     "user-minus-corner",
+    "user-off",
     "user-pause-corner",
     "user-phone-corner",
     "user-pin-corner",
@@ -11993,6 +13019,7 @@ abstract final class CoolIcons {
     "utensils",
     "vacuum-cleaner",
     "valve",
+    "van",
     "variable",
     "vault",
     "vector-square",
@@ -12013,14 +13040,17 @@ abstract final class CoolIcons {
     "volume-plus",
     "volume-text",
     "vr-headset",
+    "walking",
     "wallbox",
     "wallet",
     "warehouse",
     "warning",
     "washing-machine",
+    "waste-water",
     "watch",
     "water-heater",
     "wave-sine",
+    "wave-sine-line",
     "waveform",
     "waveform-sparkle",
     "waves",
@@ -12039,6 +13069,7 @@ abstract final class CoolIcons {
     "websocket",
     "weight",
     "whatsapp",
+    "wheat",
     "wheelchair",
     "wifi-high",
     "wifi-low",

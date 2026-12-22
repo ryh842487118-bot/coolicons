@@ -1,0 +1,43 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// Source: icons/svg/<style>/<radius>/circle-parking.svg
+// Upstream: https://github.com/krystonschwarze/coolicons
+// Regenerate with: node scripts/build-flutter.mjs
+
+import '../../cool_icon_data.dart';
+
+/// Icon data for the upstream circle-parking glyph.
+const CoolIconData circleParking = CoolIconData(
+  name: "circle-parking",
+  variants: <String, String>{
+    "line/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "line/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "line/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duocolor/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\"0.4\"/>\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12Z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duocolor/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\"0.4\"/>\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12Z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duocolor/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\"0.4\"/>\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12Z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duotone/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 12C3 7.029 7.029 3 12 3C16.971 3 21 7.029 21 12C21 16.971 16.971 21 12 21C7.029 21 3 16.971 3 12Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/>\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duotone/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 12C3 7.029 7.029 3 12 3C16.971 3 21 7.029 21 12C21 16.971 16.971 21 12 21C7.029 21 3 16.971 3 12Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/>\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duotone/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 12C3 7.029 7.029 3 12 3C16.971 3 21 7.029 21 12C21 16.971 16.971 21 12 21C7.029 21 3 16.971 3 12Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/>\n<path d=\"M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM9 17V7H12C13.65685 7 15 8.34315 15 10C15 11.65685 13.65685 13 12 13H9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "fill/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12C2 6.477 6.477 2 12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22C6.477 22 2 17.523 2 12ZM9 6C8.448 6 8 6.448 8 7V17C8 17.552 8.448 18 9 18C9.552 18 10 17.552 10 17V14H12C14.209 14 16 12.209 16 10C16 7.791 14.209 6 12 6ZM10 12V8H12C12.715 8 13.375 8.381 13.732 9C14.089 9.619 14.089 10.381 13.732 11C13.375 11.619 12.715 12 12 12Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "fill/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12C2 6.477 6.477 2 12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22C6.477 22 2 17.523 2 12ZM9 6C8.448 6 8 6.448 8 7V17C8 17.552 8.448 18 9 18C9.552 18 10 17.552 10 17V14H12C14.209 14 16 12.209 16 10C16 7.791 14.209 6 12 6ZM10 12V8H12C12.715 8 13.375 8.381 13.732 9C14.089 9.619 14.089 10.381 13.732 11C13.375 11.619 12.715 12 12 12Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "fill/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12C2 6.477 6.477 2 12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22C6.477 22 2 17.523 2 12ZM9 6C8.448 6 8 6.448 8 7V17C8 17.552 8.448 18 9 18C9.552 18 10 17.552 10 17V14H12C14.209 14 16 12.209 16 10C16 7.791 14.209 6 12 6ZM10 12V8H12C12.715 8 13.375 8.381 13.732 9C14.089 9.619 14.089 10.381 13.732 11C13.375 11.619 12.715 12 12 12Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "bulk/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12C2 6.477 6.477 2 12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22C6.477 22 2 17.523 2 12Z\" fill=\"currentColor\" fill-opacity=\"0.4\"/>\n<path d=\"M8 13V7C8 6.448 8.448 6 9 6H12C14.209 6 16 7.791 16 10C16 12.209 14.209 14 12 14H10V17C10 17.552 9.552 18 9 18C8.448 18 8 17.552 8 17ZM10 12H12C12.715 12 13.375 11.619 13.732 11C14.089 10.381 14.089 9.619 13.732 9C13.375 8.381 12.715 8 12 8H10Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "bulk/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12C2 6.477 6.477 2 12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22C6.477 22 2 17.523 2 12Z\" fill=\"currentColor\" fill-opacity=\"0.4\"/>\n<path d=\"M8 13V7C8 6.448 8.448 6 9 6H12C14.209 6 16 7.791 16 10C16 12.209 14.209 14 12 14H10V17C10 17.552 9.552 18 9 18C8.448 18 8 17.552 8 17ZM10 12H12C12.715 12 13.375 11.619 13.732 11C14.089 10.381 14.089 9.619 13.732 9C13.375 8.381 12.715 8 12 8H10Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "bulk/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12C2 6.477 6.477 2 12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22C6.477 22 2 17.523 2 12Z\" fill=\"currentColor\" fill-opacity=\"0.4\"/>\n<path d=\"M8 13V7C8 6.448 8.448 6 9 6H12C14.209 6 16 7.791 16 10C16 12.209 14.209 14 12 14H10V17C10 17.552 9.552 18 9 18C8.448 18 8 17.552 8 17ZM10 12H12C12.715 12 13.375 11.619 13.732 11C14.089 10.381 14.089 9.619 13.732 9C13.375 8.381 12.715 8 12 8H10Z\" fill=\"currentColor\"/>\n</svg>\n",
+  },
+);
