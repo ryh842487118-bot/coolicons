@@ -3,7 +3,7 @@ import path from "node:path";
 import { sameArea } from "./coverage.mjs";
 import { checkIndex, dataFile, glyphOf, iconsDir, loadIcons, RADII, root, STYLES, VARIANTS } from "./icons.mjs";
 
-const searchFile = path.join(iconsDir, "search.js");
+const SEARCH = ["search.js", "intent.js", "intent-list.js"];
 
 const started = performance.now();
 const { manifest, icons } = loadIcons();
@@ -157,8 +157,16 @@ function buildTool(name, bin) {
   rmSync(staged, { recursive: true, force: true });
   cpSync(path.join(dir, "src"), staged, { recursive: true });
   cpSync(path.join(root, "packages/cli/src/core.js"), path.join(staged, "core.js"));
-  if (!existsSync(searchFile)) throw new Error("icons/search.js is missing, run pnpm icons:public in the monorepo");
-  cpSync(searchFile, path.join(staged, "search.js"));
+  if (name === "cli") {
+    const parser = path.join(root, "node_modules/@babel/parser");
+    cpSync(path.join(parser, "lib/index.js"), path.join(staged, "vendor/parser.cjs"));
+    cpSync(path.join(parser, "LICENSE"), path.join(staged, "vendor/parser.LICENSE"));
+  }
+  for (const file of SEARCH) {
+    const source = path.join(iconsDir, file);
+    if (!existsSync(source)) throw new Error(`icons/${file} is missing, run pnpm icons:public in the monorepo`);
+    cpSync(source, path.join(staged, file));
+  }
   const index = checkIndex(manifest);
   const aliases = new Map(icons.map((icon) => [icon.name, icon.aliasOf]));
   const data = path.join(staged, "data");
