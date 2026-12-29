@@ -1,3 +1,5 @@
+// Keep Flutter-specific release changes here. The upstream release.mjs and
+// release-check.mjs must stay unmodified so upstream merges remain conflict-free.
 import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
