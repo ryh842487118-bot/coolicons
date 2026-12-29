@@ -1,0 +1,43 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// Source: icons/svg/<style>/<radius>/anthropic.svg
+// Upstream: https://github.com/krystonschwarze/coolicons
+// Regenerate with: node scripts/build-flutter.mjs
+
+import '../../cool_icon_data.dart';
+
+/// Icon data for the upstream anthropic glyph.
+const CoolIconData anthropic = CoolIconData(
+  name: "anthropic",
+  variants: <String, String>{
+    "line/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.85 5L20.45 19M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "line/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.85 5L20.45 19M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "line/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.85 5L20.45 19M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duocolor/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\"0.4\"/>\n<path d=\"M14.85 5L20.45 19\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duocolor/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\"0.4\"/>\n<path d=\"M14.85 5L20.45 19\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duocolor/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\"0.4\"/>\n<path d=\"M14.85 5L20.45 19\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duotone/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.25 14.75L9.15 5L13.05 14.75Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/>\n<path d=\"M14.85 5L20.45 19M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duotone/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.25 14.75L9.15 5L13.05 14.75Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/>\n<path d=\"M14.85 5L20.45 19M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "duotone/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.25 14.75L9.15 5L13.05 14.75Z\" fill=\"currentColor\" fill-opacity=\"0.2\"/>\n<path d=\"M14.85 5L20.45 19M3.55 19L9.15 5L14.75 19M5.25 14.75H13.05\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+    "fill/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.622 18.629L8.222 4.629C8.373 4.249 8.741 4 9.15 4C9.559 4 9.927 4.249 10.078 4.629L13.978 14.378L13.979 14.379L15.678 18.629C15.884 19.141 15.634 19.723 15.121 19.928C14.609 20.134 14.027 19.884 13.822 19.371L12.373 15.75H5.927L4.478 19.371C4.273 19.884 3.691 20.134 3.179 19.928C2.666 19.723 2.416 19.141 2.622 18.629ZM15.778 4.629L21.378 18.629C21.584 19.141 21.334 19.723 20.821 19.928C20.309 20.134 19.727 19.884 19.522 19.371L13.922 5.371C13.716 4.859 13.966 4.277 14.479 4.072C14.991 3.866 15.573 4.116 15.778 4.629ZM11.573 13.75L9.15 7.693L6.727 13.75Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "fill/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.622 18.629L8.222 4.629C8.373 4.249 8.741 4 9.15 4C9.559 4 9.927 4.249 10.078 4.629L13.978 14.378L13.979 14.379L15.678 18.629C15.884 19.141 15.634 19.723 15.121 19.928C14.609 20.134 14.027 19.884 13.822 19.371L12.373 15.75H5.927L4.478 19.371C4.273 19.884 3.691 20.134 3.179 19.928C2.666 19.723 2.416 19.141 2.622 18.629ZM15.778 4.629L21.378 18.629C21.584 19.141 21.334 19.723 20.821 19.928C20.309 20.134 19.727 19.884 19.522 19.371L13.922 5.371C13.716 4.859 13.966 4.277 14.479 4.072C14.991 3.866 15.573 4.116 15.778 4.629ZM11.573 13.75L9.15 7.693L6.727 13.75Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "fill/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.622 18.629L8.222 4.629C8.373 4.249 8.741 4 9.15 4C9.559 4 9.927 4.249 10.078 4.629L13.978 14.378L13.979 14.379L15.678 18.629C15.884 19.141 15.634 19.723 15.121 19.928C14.609 20.134 14.027 19.884 13.822 19.371L12.373 15.75H5.927L4.478 19.371C4.273 19.884 3.691 20.134 3.179 19.928C2.666 19.723 2.416 19.141 2.622 18.629ZM15.778 4.629L21.378 18.629C21.584 19.141 21.334 19.723 20.821 19.928C20.309 20.134 19.727 19.884 19.522 19.371L13.922 5.371C13.716 4.859 13.966 4.277 14.479 4.072C14.991 3.866 15.573 4.116 15.778 4.629ZM11.573 13.75L9.15 7.693L6.727 13.75Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "bulk/sharp":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.25 14.75L9.15 5L13.05 14.75Z\" fill=\"currentColor\" fill-opacity=\"0.4\"/>\n<path d=\"M2.622 18.629L8.222 4.629C8.373 4.249 8.741 4 9.15 4C9.559 4 9.927 4.249 10.078 4.629L13.978 14.378L13.979 14.379L15.678 18.629C15.884 19.141 15.634 19.723 15.121 19.928C14.609 20.134 14.027 19.884 13.822 19.371L12.373 15.75H5.927L4.478 19.371C4.273 19.884 3.691 20.134 3.179 19.928C2.666 19.723 2.416 19.141 2.622 18.629ZM15.778 4.629L21.378 18.629C21.584 19.141 21.334 19.723 20.821 19.928C20.309 20.134 19.727 19.884 19.522 19.371L13.922 5.371C13.716 4.859 13.966 4.277 14.479 4.072C14.991 3.866 15.573 4.116 15.778 4.629ZM11.573 13.75L9.15 7.693L6.727 13.75Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "bulk/regular":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.25 14.75L9.15 5L13.05 14.75Z\" fill=\"currentColor\" fill-opacity=\"0.4\"/>\n<path d=\"M2.622 18.629L8.222 4.629C8.373 4.249 8.741 4 9.15 4C9.559 4 9.927 4.249 10.078 4.629L13.978 14.378L13.979 14.379L15.678 18.629C15.884 19.141 15.634 19.723 15.121 19.928C14.609 20.134 14.027 19.884 13.822 19.371L12.373 15.75H5.927L4.478 19.371C4.273 19.884 3.691 20.134 3.179 19.928C2.666 19.723 2.416 19.141 2.622 18.629ZM15.778 4.629L21.378 18.629C21.584 19.141 21.334 19.723 20.821 19.928C20.309 20.134 19.727 19.884 19.522 19.371L13.922 5.371C13.716 4.859 13.966 4.277 14.479 4.072C14.991 3.866 15.573 4.116 15.778 4.629ZM11.573 13.75L9.15 7.693L6.727 13.75Z\" fill=\"currentColor\"/>\n</svg>\n",
+    "bulk/round":
+        "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.25 14.75L9.15 5L13.05 14.75Z\" fill=\"currentColor\" fill-opacity=\"0.4\"/>\n<path d=\"M2.622 18.629L8.222 4.629C8.373 4.249 8.741 4 9.15 4C9.559 4 9.927 4.249 10.078 4.629L13.978 14.378L13.979 14.379L15.678 18.629C15.884 19.141 15.634 19.723 15.121 19.928C14.609 20.134 14.027 19.884 13.822 19.371L12.373 15.75H5.927L4.478 19.371C4.273 19.884 3.691 20.134 3.179 19.928C2.666 19.723 2.416 19.141 2.622 18.629ZM15.778 4.629L21.378 18.629C21.584 19.141 21.334 19.723 20.821 19.928C20.309 20.134 19.727 19.884 19.522 19.371L13.922 5.371C13.716 4.859 13.966 4.277 14.479 4.072C14.991 3.866 15.573 4.116 15.778 4.629ZM11.573 13.75L9.15 7.693L6.727 13.75Z\" fill=\"currentColor\"/>\n</svg>\n",
+  },
+);
