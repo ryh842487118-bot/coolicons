@@ -92,13 +92,14 @@ jobs:
           EOF
           )"
 
-          pr_number="$(gh pr list --base main --head sync/upstream --state open --json number --jq '.[0].number // empty')"
+          # Both origin and upstream are present. Never let gh infer the target.
+          pr_number="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head sync/upstream --state open --json number --jq '.[0].number // empty')"
           if [ -z "$pr_number" ]; then
-            gh pr create \
+            gh pr create --repo "$GITHUB_REPOSITORY" \
               --base main \
               --head sync/upstream \
               --title "chore: sync upstream Coolicons" \
               --body "$body"
           else
-            gh pr edit "$pr_number" --title "chore: sync upstream Coolicons" --body "$body"
+            gh pr edit --repo "$GITHUB_REPOSITORY" "$pr_number" --title "chore: sync upstream Coolicons" --body "$body"
           fi
